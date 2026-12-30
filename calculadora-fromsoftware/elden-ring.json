@@ -1403,7 +1403,7 @@
       "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
     ]
   },
-  "rakshasagreatkatana": {
+  "rakshasasgreatkatana": {
     "weight": 9.5,
     "upgrade": {
       "system": "Umbrapiedras de forja"
@@ -1420,7 +1420,7 @@
       "Aumenta el aplomo durante los ataques, pero reduce un 10 % todas las negaciones de daño mientras se ataca."
     ]
   },
-  "heftygreatkatana": {
+  "reedgreatkatana": {
     "weight": 10,
     "upgrade": {
       "system": "Piedras de forja"
