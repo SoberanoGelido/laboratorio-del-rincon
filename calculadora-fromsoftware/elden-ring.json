@@ -1,0 +1,1374 @@
+{
+  "alabasterlordssword": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Atracción del alabastro",
+        "description": "Clava el arma en el suelo para crear un pozo de gravedad que atrae a los enemigos."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos de gravedad."
+    ]
+  },
+  "banishedknightsgreatsword": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "bastardsword": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "blasphemousblade": {
+    "weight": 13.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llamas del megalómano",
+        "description": "Imbuye la espada en llamas blasfemas y lanza una ráfaga de fuego hacia delante."
+      }
+    ],
+    "effects": [
+      "Recupera PS al derrotar enemigos."
+    ]
+  },
+  "claymore": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Garra de león",
+        "description": "Ejecuta una voltereta hacia delante y golpea al enemigo con el arma."
+      }
+    ],
+    "effects": []
+  },
+  "darkmoongreatsword": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Espadón de luz lunar",
+        "description": "Imbuye la hoja en luz lunar, aumenta temporalmente el daño mágico y permite lanzar proyectiles de luz lunar con los ataques cargados."
+      }
+    ],
+    "effects": []
+  },
+  "deathspoker": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combustión de llama espectral",
+        "description": "Enciende la punta del arma con llamas espectrales. El ataque ligero posterior extiende las llamas por el suelo, mientras que el ataque fuerte provoca una gran explosión."
+      }
+    ],
+    "effects": []
+  },
+  "flamberge": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "forkedgreatsword": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "gargoylesblackblade": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Corte de adipocira",
+        "description": "Alza el arma y ejecuta un corte que lanza un proyectil sagrado."
+      }
+    ],
+    "effects": [
+      "El proyectil de su habilidad drena gradualmente los PS del enemigo."
+    ]
+  },
+  "gargoylesgreatsword": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Corte de vacío",
+        "description": "Carga el arma y lanza un proyectil cortante de vacío a distancia."
+      }
+    ],
+    "effects": []
+  },
+  "goldenordergreatsword": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Establecer orden",
+        "description": "Alza el arma a modo de saludo para desatar una explosión dorada. Después, permite lanzar ondas de luz dorada."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos que viven en la muerte."
+    ]
+  },
+  "greatswordofdamnation": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ensartado dorado",
+        "description": "Salta y ensarta al enemigo desde arriba. Si acierta, las púas del arma se despliegan para atormentarlo desde dentro; si falla, una segunda acción permite lanzar las púas por la zona."
+      }
+    ],
+    "effects": []
+  },
+  "greatswordofsolitude": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo lunar solitario",
+        "description": "Ejecuta un potente tajo descendente que lanza un arco de luz hacia delante. Permite realizar un segundo tajo mediante un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "helphenssteeple": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llama espectral destructiva",
+        "description": "Baña la hoja en llamas espectrales, aumentando temporalmente el daño mágico de los ataques y añadiendo acumulación de congelación."
+      }
+    ],
+    "effects": []
+  },
+  "inseparablesword": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja sagrada",
+        "description": "Imbuye el arma con energía sagrada y lanza un proyectil de hojas doradas. El encantamiento permanece activo durante un breve periodo."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos que viven en la muerte."
+    ]
+  },
+  "leontielsgreatsword": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Muleta",
+        "description": "Extiende un paño rojo para incitar al enemigo a atacar. Permite esquivar sus golpes mediante ataques normales o potentes y contraatacar. Los ataques potentes pueden cargarse para aumentar su fuerza."
+      }
+    ],
+    "effects": []
+  },
+  "maraisexecutionerssword": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Espada danzante de Eochaid",
+        "description": "Imbuye la espada de energía y la lanza hacia delante en un ataque giratorio que inflige daño continuamente. Puede cargarse para aumentar su alcance y duración."
+      }
+    ],
+    "effects": []
+  },
+  "ordovissgreatsword": {
+    "weight": 12,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Vórtice de Ordovis",
+        "description": "Canaliza el poder del crisol primigenio para hacer girar la espada en el aire antes de estrellarla contra el suelo. Puede cargarse para aumentar su potencia."
+      }
+    ],
+    "effects": []
+  },
+  "sacredrelicsword": {
+    "weight": 11,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ola de oro",
+        "description": "Alza la espada y libera una amplia onda de energía dorada que avanza hacia delante e inflige daño sagrado a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "swordofmilos": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Chillido de Milos",
+        "description": "Emite un grito terrorífico y maldito que reduce la negación de daño y las resistencias a estados de los enemigos cercanos. Mientras está activo, los ataques potentes se convierten en un combo."
+      }
+    ],
+    "effects": [
+      "Recupera PC al derrotar enemigos."
+    ]
+  },
+  "knightsgreatsword": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "irongreatsword": {
+    "weight": 12,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "lordswornsgreatsword": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "lizardgreatsword": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "greatsword": {
+    "weight": 23,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "watchdogsgreatsword": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "malikethsblackblade": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Muerte Escrita",
+        "description": "Clava el espadón en el suelo para liberar los restos de la Muerte Escrita e invocar una profusión de hojas. El ataque reduce los PS máximos del enemigo y continúa desgastando sus PS durante un breve periodo."
+      }
+    ],
+    "effects": []
+  },
+  "trollsgoldensword": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido de trol",
+        "description": "Emite un potente rugido que genera ondas de choque y hace retroceder a los enemigos cercanos."
+      }
+    ],
+    "effects": []
+  },
+  "zweihander": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "starscourgegreatsword": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de Llamaestrellas",
+        "description": "Une las dos espadas y ruge hacia el cielo para atraer a los enemigos cercanos con una onda gravitatoria. Vuelve a activar la habilidad para estrellar ambas espadas contra el suelo y liberar una explosión de gravedad."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los enemigos de gravedad."
+    ]
+  },
+  "royalgreatsword": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ataque del lobo",
+        "description": "Imbuye el espadón de escarcha, ejecuta una voltereta hacia delante y lo clava en el suelo para liberar una ráfaga helada."
+      }
+    ],
+    "effects": []
+  },
+  "godslayersgreatsword": {
+    "weight": 17.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llama negra de la Reina",
+        "description": "Recubre la espada con la llama negra exterminadora de dioses y ejecuta un tajo en barrido. Puede realizarse un segundo ataque; las llamas negras siguen consumiendo los PS del enemigo durante un tiempo."
+      }
+    ],
+    "effects": []
+  },
+  "ruinsgreatsword": {
+    "weight": 23,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ola de destrucción",
+        "description": "Alza la espada y la estrella contra el suelo para liberar una onda de fuerza gravitatoria."
+      }
+    ],
+    "effects": []
+  },
+  "graftedbladegreatsword": {
+    "weight": 21,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Juramento de venganza",
+        "description": "Jura vengar al clan para aumentar temporalmente todos los atributos y el aplomo."
+      }
+    ],
+    "effects": []
+  },
+  "trollknightssword": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido de trol",
+        "description": "Emite un intenso rugido que genera ondas de choque y hace retroceder a los enemigos cercanos. Puede seguirse de un ataque potente que estrella el arma contra el suelo."
+      }
+    ],
+    "effects": []
+  },
+  "ancientmeteoricoregreatsword": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga de luz blanca",
+        "description": "Invoca la luz blanca del mineral de meteorito ancestral y se lanza en una embestida que atraviesa a los enemigos. Vuelve a activar la habilidad para hacer estallar la luz."
+      }
+    ],
+    "effects": []
+  },
+  "fireknightsgreatsword": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "greatswordofradahnlord": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Consorte prometido",
+        "description": "Imbuye las dos espadas con la luz de Miquella y ejecuta un tajo acompañado de columnas de luz. Permite realizar dos ataques adicionales mediante nuevas pulsaciones."
+      }
+    ],
+    "effects": []
+  },
+  "moonrithyllsknightsword": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Gran falange",
+        "description": "Crea un arco defensivo de grandes cuchillas mágicas que atacan automáticamente a los enemigos cercanos. Puede seguirse de un ataque potente que ejecuta una estocada."
+      }
+    ],
+    "effects": []
+  },
+  "greatswordofradahnlight": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo ultraveloz",
+        "description": "Adopta una forma luminosa y salta hacia delante para asestar un tajo descendente a la velocidad de la luz, seguido de otro ataque de luz. Puede cargarse para aumentar la potencia y los ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "cariansorcerysword": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": [
+      "Permite lanzar hechicerías de piedra refulgente con los ataques fuertes."
+    ]
+  },
+  "estoc": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "cleanrotknightssword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "rapier": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "rogiersrapier": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida reiterada",
+        "description": "Se lanza hacia delante con una estocada y, al volver a activar la habilidad, encadena una serie de estocadas rápidas."
+      }
+    ],
+    "effects": []
+  },
+  "antspurrapier": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "frozenneedle": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "noblesestoc": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "wingofastel": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Nube de estrellas",
+        "description": "Imbuye las alas de los innatos de magia para crear una oscura nube de estrellas frente a ti, que estalla al cabo de poco tiempo."
+      }
+    ],
+    "effects": []
+  },
+  "scimitar": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "falchion": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "banditscurvedsword": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "beastmanscurvedsword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "scavengerscurvedsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "noxflowingsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Forma líquida",
+        "description": "Transforma temporalmente el arma a su forma líquida para blandirla como un látigo y ejecutar un amplio movimiento de barrido."
+      }
+    ],
+    "effects": []
+  },
+  "flowingcurvedsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "grossmesser": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "magmablade": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lluvia de magma",
+        "description": "Golpea a los enemigos con un movimiento giratorio mientras esparces magma a tu alrededor. Puedes repetir la habilidad para continuar atacando."
+      }
+    ],
+    "effects": []
+  },
+  "mantisblade": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "shamshir": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "shotel": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "eclipseshotel": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llamarada mortal",
+        "description": "Imbuye el arma con las llamas del Príncipe de la Muerte para infligir el efecto de muerte a los enemigos. Una segunda activación ejecuta un tajo descendente que provoca una explosión."
+      }
+    ],
+    "effects": []
+  },
+  "hornedwarriorssword": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Invocación de cuernos",
+        "description": "Invoca cuernos retorcidos para cubrir la hoja del arma. Al clavarla en el suelo, genera cuernos punzantes."
+      }
+    ],
+    "effects": []
+  },
+  "spiritsword": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Corte de rencor",
+        "description": "Gira mientras cortas a los enemigos y convoca espíritus vengativos que persiguen a los objetivos. Una segunda activación permite ejecutar otro ataque."
+      }
+    ],
+    "effects": []
+  },
+  "falx": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja vengadora",
+        "description": "Acércate a un enemigo y ábrelo en canal con las cuchillas. Si continúas pulsando, prolongarás el impulso inicial; después, un ataque fuerte despedaza al enemigo."
+      }
+    ],
+    "effects": []
+  },
+  "dancingbladeofranah": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza sin fin",
+        "description": "Ejecuta un furioso baile consistente en una sucesión de ataques cortantes. Si continúas pulsando, el baile seguirá mientras tengas energía."
+      }
+    ],
+    "effects": []
+  },
+  "serpentgodscurvedsword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": [
+      "Recupera PS al derrotar enemigos."
+    ]
+  },
+  "bloodhoundsfang": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Delicadeza del sabueso",
+        "description": "Realiza una voltereta hacia atrás mientras cortas al enemigo y te alejas de él. Si ejecutas un ataque fuerte a continuación, te abalanzarás de nuevo sobre el objetivo con un potente tajo."
+      }
+    ],
+    "effects": []
+  },
+  "dismounter": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "zamorcurvedsword": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tormenta helada de Zamor",
+        "description": "Hunde la espada curva en el suelo y acumula potencia antes de desatar una tormenta helada que golpea todo lo que te rodea."
+      }
+    ],
+    "effects": []
+  },
+  "magmawyrmsscalesword": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Guillotina de magma",
+        "description": "Salta y golpea el suelo con la espada para crear un charco de magma. Puedes volver a activar la habilidad para ejecutar un segundo tajo."
+      }
+    ],
+    "effects": []
+  },
+  "morgottscursedsword": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo de sangre maldita",
+        "description": "Avanza rápidamente y ejecuta un tajo descendente que deja un rastro de sangre maldita. Puedes realizar un ataque adicional después del movimiento inicial."
+      }
+    ],
+    "effects": []
+  },
+  "onyxlordsgreatsword": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Repulsión del ónice",
+        "description": "Clava la espada en el suelo y libera un pozo gravitatorio que repele a los enemigos cercanos."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos afines a la gravedad."
+    ]
+  },
+  "monksflameblade": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "omencleaver": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "beastmanscleaver": {
+    "weight": 16.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "freyjasgreatsword": {
+    "weight": 14,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": [
+      "Aumenta un 10 % el daño de las habilidades de batalla vinculadas a la Melena Roja."
+    ]
+  },
+  "hornedwarriorsgreatsword": {
+    "weight": 13,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Invocación de cuernos: Tormenta",
+        "description": "Imbuye la espada con el poder de los cuernos y ejecuta un giro que genera una tormenta de viento. Puedes volver a activar la habilidad para realizar un ataque adicional."
+      }
+    ],
+    "effects": []
+  },
+  "heftyscimitar": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "uchigatana": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Desenvainar",
+        "description": "Envaina la espada y adopta una posición de alerta. Ejecuta un rápido tajo al acompañar la habilidad con un ataque normal o potente."
+      }
+    ],
+    "effects": []
+  },
+  "nagakiba": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Colmillo perforador",
+        "description": "Mantén la hoja en posición horizontal y lánzate hacia delante con una embestida capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "serpentboneblade": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo doble",
+        "description": "Ejecuta un tajo cruzado desde una posición baja. Puedes encadenar hasta dos ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "meteoricoreblade": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Gravitas",
+        "description": "Perfora el suelo con el arma para infligir daño y crear un campo gravitatorio que atrae a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "moonveil": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Luz lunar transitoria",
+        "description": "Envaina la espada y adopta una posición de alerta. Desenvaina rápidamente con un ataque normal o potente para lanzar un tajo acompañado de una onda de luz lunar."
+      }
+    ],
+    "effects": []
+  },
+  "riversofblood": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Occisadora",
+        "description": "Canaliza sangre maldita en la hoja para ejecutar una sucesión de ataques cruzados. Activa de nuevo la habilidad para realizar otra sucesión."
+      }
+    ],
+    "effects": []
+  },
+  "dragonscaleblade": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja del rayo gélido",
+        "description": "Imbuye la hoja con el poder de un rayo gélido y desátalo sobre el enemigo. El efecto permanece activo durante un breve periodo."
+      }
+    ],
+    "effects": []
+  },
+  "handofmalenia": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza de las anátidas",
+        "description": "Realiza una serie de saltos sobre un solo pie para desencadenar un rápido combo de tajos. Puedes continuar con otros dos ataques."
+      }
+    ],
+    "effects": []
+  },
+  "starlinedsword": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Línea de estrellas de Onze",
+        "description": "Imbuye de energía mágica las piedras refulgentes alineadas y ejecuta un tajo. Puedes repetir la habilidad para realizar hasta dos ataques adicionales, cada vez más dañinos."
+      }
+    ],
+    "effects": []
+  },
+  "swordofnight": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo de brujería",
+        "description": "Sujeta la espada a la altura del pecho e imbúyela de la oscuridad de la Noche antes de desatar una serie de ataques incorpóreos que no pueden bloquearse. Puedes cargar la habilidad para aumentar su potencia."
+      }
+    ],
+    "effects": []
+  }
+}
