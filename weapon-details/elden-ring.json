@@ -460,5 +460,80 @@
       }
     ],
     "effects": []
+  },
+  "royalgreatsword": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ataque del lobo",
+        "description": "Imbuye el espadón de escarcha, ejecuta una voltereta hacia delante y lo clava en el suelo para liberar una ráfaga helada."
+      }
+    ],
+    "effects": []
+  },
+  "godslayersgreatsword": {
+    "weight": 17.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llama negra de la Reina",
+        "description": "Recubre la espada con la llama negra exterminadora de dioses y ejecuta un tajo en barrido. Puede realizarse un segundo ataque; las llamas negras siguen consumiendo los PS del enemigo durante un tiempo."
+      }
+    ],
+    "effects": []
+  },
+  "ruinsgreatsword": {
+    "weight": 23,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ola de destrucción",
+        "description": "Alza la espada y la estrella contra el suelo para liberar una onda de fuerza gravitatoria."
+      }
+    ],
+    "effects": []
+  },
+  "graftedbladegreatsword": {
+    "weight": 21,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Juramento de venganza",
+        "description": "Jura vengar al clan para aumentar temporalmente todos los atributos y el aplomo."
+      }
+    ],
+    "effects": []
+  },
+  "trollknightssword": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido de trol",
+        "description": "Emite un intenso rugido que genera ondas de choque y hace retroceder a los enemigos cercanos. Puede seguirse de un ataque potente que estrella el arma contra el suelo."
+      }
+    ],
+    "effects": []
   }
 }
