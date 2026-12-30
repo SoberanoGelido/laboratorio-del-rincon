@@ -753,5 +753,300 @@
       }
     ],
     "effects": []
+  },
+  "wingofastel": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Nube de estrellas",
+        "description": "Imbuye las alas de los innatos de magia para crear una oscura nube de estrellas frente a ti, que estalla al cabo de poco tiempo."
+      }
+    ],
+    "effects": []
+  },
+  "scimitar": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "falchion": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "banditscurvedsword": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "beastmanscurvedsword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "scavengerscurvedsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de hemorragias (45)."
+    ]
+  },
+  "noxflowingsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Forma líquida",
+        "description": "Transforma temporalmente el arma a su forma líquida para blandirla como un látigo y ejecutar un amplio movimiento de barrido."
+      }
+    ],
+    "effects": []
+  },
+  "flowingcurvedsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "grossmesser": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "magmablade": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lluvia de magma",
+        "description": "Golpea a los enemigos con un movimiento giratorio mientras esparces magma a tu alrededor. Puedes repetir la habilidad para continuar atacando."
+      }
+    ],
+    "effects": []
+  },
+  "mantisblade": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "shamshir": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "shotel": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "eclipseshotel": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llamarada mortal",
+        "description": "Imbuye el arma con las llamas del Príncipe de la Muerte para infligir el efecto de muerte a los enemigos. Una segunda activación ejecuta un tajo descendente que provoca una explosión."
+      }
+    ],
+    "effects": [
+      "La habilidad Llamarada mortal añade acumulación de muerte a los ataques."
+    ]
+  },
+  "hornedwarriorssword": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Invocación de cuernos",
+        "description": "Invoca cuernos retorcidos para cubrir la hoja del arma. Al clavarla en el suelo, genera cuernos punzantes."
+      }
+    ],
+    "effects": []
+  },
+  "spiritsword": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Corte de rencor",
+        "description": "Gira mientras cortas a los enemigos y convoca espíritus vengativos que persiguen a los objetivos. Una segunda activación permite ejecutar otro ataque."
+      }
+    ],
+    "effects": [
+      "La habilidad Corte de rencor provoca acumulación de congelación (60/90)."
+    ]
+  },
+  "falx": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja vengadora",
+        "description": "Acércate a un enemigo y ábrelo en canal con las cuchillas. Si continúas pulsando, prolongarás el impulso inicial; después, un ataque fuerte despedaza al enemigo."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de hemorragias (55)."
+    ]
+  },
+  "dancingbladeofranah": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza sin fin",
+        "description": "Ejecuta un furioso baile consistente en una sucesión de ataques cortantes. Si continúas pulsando, el baile seguirá mientras tengas energía."
+      }
+    ],
+    "effects": []
+  },
+  "serpentgodscurvedsword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": [
+      "Recupera PS al derrotar enemigos."
+    ]
   }
 }
