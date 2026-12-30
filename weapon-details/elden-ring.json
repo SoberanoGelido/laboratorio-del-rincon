@@ -718,9 +718,7 @@
         "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
       }
     ],
-    "effects": [
-      "Provoca acumulación de putrefacción roja (55)."
-    ]
+    "effects": []
   },
   "frozenneedle": {
     "weight": 2.5,
@@ -735,9 +733,7 @@
         "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
       }
     ],
-    "effects": [
-      "Provoca acumulación de congelación (60)."
-    ]
+    "effects": []
   },
   "noblesestoc": {
     "weight": 3.5,
@@ -842,9 +838,7 @@
         "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
-    "effects": [
-      "Provoca acumulación de hemorragias (45)."
-    ]
+    "effects": []
   },
   "noxflowingsword": {
     "weight": 3.5,
@@ -964,9 +958,7 @@
         "description": "Imbuye el arma con las llamas del Príncipe de la Muerte para infligir el efecto de muerte a los enemigos. Una segunda activación ejecuta un tajo descendente que provoca una explosión."
       }
     ],
-    "effects": [
-      "La habilidad Llamarada mortal añade acumulación de muerte a los ataques."
-    ]
+    "effects": []
   },
   "hornedwarriorssword": {
     "weight": 5,
@@ -996,9 +988,7 @@
         "description": "Gira mientras cortas a los enemigos y convoca espíritus vengativos que persiguen a los objetivos. Una segunda activación permite ejecutar otro ataque."
       }
     ],
-    "effects": [
-      "La habilidad Corte de rencor provoca acumulación de congelación (60/90)."
-    ]
+    "effects": []
   },
   "falx": {
     "weight": 4,
@@ -1013,9 +1003,7 @@
         "description": "Acércate a un enemigo y ábrelo en canal con las cuchillas. Si continúas pulsando, prolongarás el impulso inicial; después, un ataque fuerte despedaza al enemigo."
       }
     ],
-    "effects": [
-      "Provoca acumulación de hemorragias (55)."
-    ]
+    "effects": []
   },
   "dancingbladeofranah": {
     "weight": 3.5,
@@ -1062,9 +1050,7 @@
         "description": "Realiza una voltereta hacia atrás mientras cortas al enemigo y te alejas de él. Si ejecutas un ataque fuerte a continuación, te abalanzarás de nuevo sobre el objetivo con un potente tajo."
       }
     ],
-    "effects": [
-      "Provoca acumulación de hemorragias (55)."
-    ]
+    "effects": []
   },
   "dismounter": {
     "weight": 10,
@@ -1094,9 +1080,7 @@
         "description": "Hunde la espada curva en el suelo y acumula potencia antes de desatar una tormenta helada que golpea todo lo que te rodea."
       }
     ],
-    "effects": [
-      "Provoca acumulación de congelación (65)."
-    ]
+    "effects": []
   },
   "magmawyrmsscalesword": {
     "weight": 15,
@@ -1126,9 +1110,7 @@
         "description": "Avanza rápidamente y ejecuta un tajo descendente que deja un rastro de sangre maldita. Puedes realizar un ataque adicional después del movimiento inicial."
       }
     ],
-    "effects": [
-      "Provoca acumulación de hemorragias (60)."
-    ]
+    "effects": []
   },
   "onyxlordsgreatsword": {
     "weight": 11.5,
