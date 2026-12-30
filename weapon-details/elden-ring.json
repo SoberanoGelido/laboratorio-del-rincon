@@ -308,5 +308,81 @@
       }
     ],
     "effects": []
-  }
+  },
+  "zweihander": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "greatsword": {
+    "weight": 23.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "watchdogsgreatsword": {
+    "weight": 22.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "fireknightsgreatsword": {
+    "weight": 16.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "trollsgoldensword": {
+    "weight": 19.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido de trol",
+        "description": "Habilidad predeterminada. Emite un potente rugido que genera ondas de choque y hace retroceder a los enemigos cercanos. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  
 }
