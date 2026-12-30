@@ -1049,7 +1049,7 @@
       "Recupera PS al derrotar enemigos."
     ]
   },
-  "bloodhoundfang": {
+  "bloodhoundsfang": {
     "weight": 11.5,
     "upgrade": {
       "system": "Umbrapiedras de forja"
@@ -1098,7 +1098,7 @@
       "Provoca acumulación de congelación (65)."
     ]
   },
-  "magmawyrmscalesword": {
+  "magmawyrmsscalesword": {
     "weight": 15,
     "upgrade": {
       "system": "Umbrapiedras de forja"
@@ -1113,7 +1113,7 @@
     ],
     "effects": []
   },
-  "morgottcursedsword": {
+  "morgottscursedsword": {
     "weight": 7.5,
     "upgrade": {
       "system": "Umbrapiedras de forja"
