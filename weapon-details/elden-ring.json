@@ -2,7 +2,7 @@
   "alabasterlordsword": {
     "weight": 8.0,
     "upgrade": {
-      "system": "Piedras de forja sombrías"
+      "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
     "protection": {
@@ -76,7 +76,7 @@
   "blasphemousblade": {
     "weight": 13.5,
     "upgrade": {
-      "system": "Piedras de forja sombrías"
+      "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
     "protection": {
@@ -126,7 +126,7 @@
   "darkmoongreatsword": {
     "weight": 10.0,
     "upgrade": {
-      "system": "Piedras de forja sombrías"
+      "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
     "protection": {
