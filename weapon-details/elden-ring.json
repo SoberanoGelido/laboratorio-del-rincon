@@ -309,81 +309,6 @@
     ],
     "effects": []
   },
-  "zweihander": {
-    "weight": 15.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Pisotón y tajo vertical",
-        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
-      }
-    ],
-    "effects": []
-  },
-  "greatsword": {
-    "weight": 23,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Pisotón y tajo vertical",
-        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
-      }
-    ],
-    "effects": []
-  },
-  "watchdogsgreatsword": {
-    "weight": 22,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Pisotón y tajo vertical",
-        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
-      }
-    ],
-    "effects": []
-  },
-  "fireknightsgreatsword": {
-    "weight": 16,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Pisotón y tajo vertical",
-        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
-      }
-    ],
-    "effects": []
-  },
-  "trollsgoldensword": {
-    "weight": 19,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Rugido de trol",
-        "description": "Emite un potente rugido que genera ondas de choque y hace retroceder a los enemigos cercanos."
-      }
-    ],
-    "effects": []
-  },
   "swordofmilos": {
     "weight": 10,
     "upgrade": {
@@ -461,6 +386,98 @@
     ],
     "effects": []
   },
+  "greatsword": {
+    "weight": 23,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "watchdogsgreatsword": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "malikethsblackblade": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Muerte Escrita",
+        "description": "Clava el espadón en el suelo para liberar los restos de la Muerte Escrita e invocar una profusión de hojas. El ataque reduce los PS máximos del enemigo y continúa desgastando sus PS durante un breve periodo."
+      }
+    ],
+    "effects": []
+  },
+  "trollsgoldensword": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido de trol",
+        "description": "Emite un potente rugido que genera ondas de choque y hace retroceder a los enemigos cercanos."
+      }
+    ],
+    "effects": []
+  },
+  "zweihander": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "starscourgegreatsword": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de Llamaestrellas",
+        "description": "Une las dos espadas y ruge hacia el cielo para atraer a los enemigos cercanos con una onda gravitatoria. Vuelve a activar la habilidad para estrellar ambas espadas contra el suelo y liberar una explosión de gravedad."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los enemigos de gravedad."
+    ]
+  },
   "royalgreatsword": {
     "weight": 20,
     "upgrade": {
@@ -532,6 +549,81 @@
       {
         "name": "Rugido de trol",
         "description": "Emite un intenso rugido que genera ondas de choque y hace retroceder a los enemigos cercanos. Puede seguirse de un ataque potente que estrella el arma contra el suelo."
+      }
+    ],
+    "effects": []
+  },
+  "ancientmeteoricoregreatsword": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga de luz blanca",
+        "description": "Invoca la luz blanca del mineral de meteorito ancestral y se lanza en una embestida que atraviesa a los enemigos. Vuelve a activar la habilidad para hacer estallar la luz."
+      }
+    ],
+    "effects": []
+  },
+  "fireknightsgreatsword": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "greatswordofradahnlord": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Consorte prometido",
+        "description": "Imbuye las dos espadas con la luz de Miquella y ejecuta un tajo acompañado de columnas de luz. Permite realizar dos ataques adicionales mediante nuevas pulsaciones."
+      }
+    ],
+    "effects": []
+  },
+  "moonrithyllsknightsword": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Gran falange",
+        "description": "Crea un arco defensivo de grandes cuchillas mágicas que atacan automáticamente a los enemigos cercanos. Puede seguirse de un ataque potente que ejecuta una estocada."
+      }
+    ],
+    "effects": []
+  },
+  "greatswordofradahnlight": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo ultraveloz",
+        "description": "Adopta una forma luminosa y salta hacia delante para asestar un tajo descendente a la velocidad de la luz, seguido de otro ataque de luz. Puede cargarse para aumentar la potencia y los ataques adicionales."
       }
     ],
     "effects": []
