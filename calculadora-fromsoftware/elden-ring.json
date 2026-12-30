@@ -1370,5 +1370,69 @@
       }
     ],
     "effects": []
+  },
+  "greatkatana": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Posición elevada",
+        "description": "Adopta una posición de guardia con la espada en alto. El ataque normal ejecuta un tajo descendente mientras avanzas; el ataque fuerte encadena varios tajos descendentes."
+      }
+    ],
+    "effects": []
+  },
+  "dragonhuntersgreatkatana": {
+    "weight": 10.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo hiendedragones",
+        "description": "Envuelve la hoja en un aura de grava afilada y ejecuta un amplio tajo en salto. Al cargar la habilidad, también dispara el aura a distancia."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
+    ]
+  },
+  "rakshasagreatkatana": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Siega de malas hierbas",
+        "description": "Ejecuta amplios tajos horizontales con la espada, que pueden repetirse mientras quede energía."
+      }
+    ],
+    "effects": [
+      "Aumenta el aplomo durante los ataques, pero reduce un 10 % todas las negaciones de daño mientras se ataca."
+    ]
+  },
+  "heftygreatkatana": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Posición elevada",
+        "description": "Adopta una posición de guardia con la espada en alto. El ataque normal ejecuta un tajo descendente mientras avanzas; el ataque fuerte encadena varios tajos descendentes."
+      }
+    ],
+    "effects": []
   }
 }
