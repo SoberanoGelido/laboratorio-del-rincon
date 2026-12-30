@@ -1,1 +1,150 @@
-{}
+{
+  "alabasterlordsword": {
+    "weight": 8.0,
+    "upgrade": {
+      "system": "Piedras de forja sombrías"
+    },
+    "canChangeAffinity": false,
+    "protection": {
+      "standard": {
+        "physical": 56,
+        "magic": 33,
+        "fire": 27,
+        "lightning": 27,
+        "holy": 27,
+        "stability": 39
+      }
+    },
+    "skills": [
+      {
+        "name": "Atracción de los Señores de Alabastro",
+        "description": "Habilidad predeterminada. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos de gravedad."
+    ]
+  },
+  "banishedknightsgreatsword": {
+    "weight": 10.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {
+      "standard": {
+        "physical": 68,
+        "magic": 36,
+        "fire": 36,
+        "lightning": 36,
+        "holy": 36,
+        "stability": 44
+      }
+    },
+    "skills": [
+      {
+        "name": "Tajo ascendente",
+        "description": "Habilidad predeterminada. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "bastardsword": {
+    "weight": 9.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {
+      "standard": {
+        "physical": 65,
+        "magic": 35,
+        "fire": 35,
+        "lightning": 35,
+        "holy": 35,
+        "stability": 42
+      }
+    },
+    "skills": [
+      {
+        "name": "Tajo ascendente",
+        "description": "Habilidad predeterminada. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "blasphemousblade": {
+    "weight": 13.5,
+    "upgrade": {
+      "system": "Piedras de forja sombrías"
+    },
+    "canChangeAffinity": false,
+    "protection": {
+      "standard": {
+        "physical": 56,
+        "magic": 39,
+        "fire": 54,
+        "lightning": 39,
+        "holy": 39,
+        "stability": 42
+      }
+    },
+    "skills": [
+      {
+        "name": "Llamas del saqueador",
+        "description": "Habilidad predeterminada. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": [
+      "Recupera PS al derrotar enemigos."
+    ]
+  },
+  "claymore": {
+    "weight": 9.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {
+      "standard": {
+        "physical": 65,
+        "magic": 35,
+        "fire": 35,
+        "lightning": 35,
+        "holy": 35,
+        "stability": 42
+      }
+    },
+    "skills": [
+      {
+        "name": "Garra de león",
+        "description": "Habilidad predeterminada. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "darkmoongreatsword": {
+    "weight": 10.0,
+    "upgrade": {
+      "system": "Piedras de forja sombrías"
+    },
+    "canChangeAffinity": false,
+    "protection": {
+      "standard": {
+        "physical": 57,
+        "magic": 63,
+        "fire": 31,
+        "lightning": 31,
+        "holy": 31,
+        "stability": 44
+      }
+    },
+    "skills": [
+      {
+        "name": "Espadón de luz lunar",
+        "description": "Habilidad predeterminada. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  }
+}
