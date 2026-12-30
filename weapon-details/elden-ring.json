@@ -1220,5 +1220,155 @@
       }
     ],
     "effects": []
+  },
+  "uchigatana": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Desenvainar",
+        "description": "Envaina la espada y adopta una posición de alerta. Ejecuta un rápido tajo al acompañar la habilidad con un ataque normal o potente."
+      }
+    ],
+    "effects": []
+  },
+  "nagakiba": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Colmillo perforador",
+        "description": "Mantén la hoja en posición horizontal y lánzate hacia delante con una embestida capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "serpentboneblade": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo doble",
+        "description": "Ejecuta un tajo cruzado desde una posición baja. Puedes encadenar hasta dos ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "meteoricoreblade": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Gravitas",
+        "description": "Perfora el suelo con el arma para infligir daño y crear un campo gravitatorio que atrae a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "moonveil": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Luz lunar transitoria",
+        "description": "Envaina la espada y adopta una posición de alerta. Desenvaina rápidamente con un ataque normal o potente para lanzar un tajo acompañado de una onda de luz lunar."
+      }
+    ],
+    "effects": []
+  },
+  "riversofblood": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Occisadora",
+        "description": "Canaliza sangre maldita en la hoja para ejecutar una sucesión de ataques cruzados. Activa de nuevo la habilidad para realizar otra sucesión."
+      }
+    ],
+    "effects": []
+  },
+  "dragonscaleblade": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja del rayo gélido",
+        "description": "Imbuye la hoja con el poder de un rayo gélido y desátalo sobre el enemigo. El efecto permanece activo durante un breve periodo."
+      }
+    ],
+    "effects": []
+  },
+  "handofmalenia": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza de las anátidas",
+        "description": "Realiza una serie de saltos sobre un solo pie para desencadenar un rápido combo de tajos. Puedes continuar con otros dos ataques."
+      }
+    ],
+    "effects": []
+  },
+  "starlinedsword": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Línea de estrellas de Onze",
+        "description": "Imbuye de energía mágica las piedras refulgentes alineadas y ejecuta un tajo. Puedes repetir la habilidad para realizar hasta dos ataques adicionales, cada vez más dañinos."
+      }
+    ],
+    "effects": []
+  },
+  "swordofnight": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo de brujería",
+        "description": "Sujeta la espada a la altura del pecho e imbúyela de la oscuridad de la Noche antes de desatar una serie de ataques incorpóreos que no pueden bloquearse. Puedes cargar la habilidad para aumentar su potencia."
+      }
+    ],
+    "effects": []
   }
 }
