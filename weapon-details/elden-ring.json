@@ -627,5 +627,131 @@
       }
     ],
     "effects": []
+  },
+  "cariansorcerysword": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": [
+      "Permite lanzar hechicerías de piedra refulgente con los ataques fuertes."
+    ]
+  },
+  "estoc": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "cleanrotknightssword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "rapier": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "rogiersrapier": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estocada reiterada",
+        "description": "Se lanza hacia delante con una estocada y, al volver a activar la habilidad, encadena una serie de estocadas rápidas."
+      }
+    ],
+    "effects": []
+  },
+  "antspurrapier": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de putrefacción roja (55)."
+    ]
+  },
+  "frozenneedle": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de congelación (60)."
+    ]
+  },
+  "noblesestoc": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
   }
 }
