@@ -1048,5 +1048,195 @@
     "effects": [
       "Recupera PS al derrotar enemigos."
     ]
+  },
+  "bloodhoundfang": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Delicadeza del sabueso",
+        "description": "Realiza una voltereta hacia atrás mientras cortas al enemigo y te alejas de él. Si ejecutas un ataque fuerte a continuación, te abalanzarás de nuevo sobre el objetivo con un potente tajo."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de hemorragias (55)."
+    ]
+  },
+  "dismounter": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "zamorcurvedsword": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tormenta helada de Zamor",
+        "description": "Hunde la espada curva en el suelo y acumula potencia antes de desatar una tormenta helada que golpea todo lo que te rodea."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de congelación (65)."
+    ]
+  },
+  "magmawyrmscalesword": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Guillotina de magma",
+        "description": "Salta y golpea el suelo con la espada para crear un charco de magma. Puedes volver a activar la habilidad para ejecutar un segundo tajo."
+      }
+    ],
+    "effects": []
+  },
+  "morgottcursedsword": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo de sangre maldita",
+        "description": "Avanza rápidamente y ejecuta un tajo descendente que deja un rastro de sangre maldita. Puedes realizar un ataque adicional después del movimiento inicial."
+      }
+    ],
+    "effects": [
+      "Provoca acumulación de hemorragias (60)."
+    ]
+  },
+  "onyxlordsgreatsword": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Repulsión del ónice",
+        "description": "Clava la espada en el suelo y libera un pozo gravitatorio que repele a los enemigos cercanos."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos afines a la gravedad."
+    ]
+  },
+  "monksflameblade": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "omencleaver": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "beastmanscleaver": {
+    "weight": 16.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "freyjasgreatsword": {
+    "weight": 14,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": [
+      "Aumenta un 10 % el daño de las habilidades de batalla vinculadas a la Melena Roja."
+    ]
+  },
+  "hornedwarriorsgreatsword": {
+    "weight": 13,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Invocación de cuernos: Tormenta",
+        "description": "Imbuye la espada con el poder de los cuernos y ejecuta un giro que genera una tormenta de viento. Puedes volver a activar la habilidad para realizar un ataque adicional."
+      }
+    ],
+    "effects": []
+  },
+  "heftyscimitar": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
   }
 }
