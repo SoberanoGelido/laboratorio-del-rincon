@@ -5,20 +5,11 @@
       "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
-    "protection": {
-      "standard": {
-        "physical": 56,
-        "magic": 33,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "stability": 39
-      }
-    },
+    "protection": {},
     "skills": [
       {
-        "name": "Atracción de los Señores de Alabastro",
-        "description": "Habilidad predeterminada. No se puede sustituir por Cenizas de guerra."
+        "name": "Atracción del alabastro",
+        "description": "Habilidad predeterminada. Clava el arma en el suelo para crear un pozo de gravedad que atrae a los enemigos. No se puede sustituir por Cenizas de guerra."
       }
     ],
     "effects": [
@@ -31,20 +22,11 @@
       "system": "Piedras de forja"
     },
     "canChangeAffinity": true,
-    "protection": {
-      "standard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "stability": 44
-      }
-    },
+    "protection": {},
     "skills": [
       {
-        "name": "Tajo ascendente",
-        "description": "Habilidad predeterminada. Se puede sustituir por otras Cenizas de guerra compatibles."
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
       }
     ],
     "effects": []
@@ -55,20 +37,11 @@
       "system": "Piedras de forja"
     },
     "canChangeAffinity": true,
-    "protection": {
-      "standard": {
-        "physical": 65,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "stability": 42
-      }
-    },
+    "protection": {},
     "skills": [
       {
-        "name": "Tajo ascendente",
-        "description": "Habilidad predeterminada. Se puede sustituir por otras Cenizas de guerra compatibles."
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
       }
     ],
     "effects": []
@@ -79,20 +52,11 @@
       "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
-    "protection": {
-      "standard": {
-        "physical": 56,
-        "magic": 39,
-        "fire": 54,
-        "lightning": 39,
-        "holy": 39,
-        "stability": 42
-      }
-    },
+    "protection": {},
     "skills": [
       {
-        "name": "Llamas del saqueador",
-        "description": "Habilidad predeterminada. No se puede sustituir por Cenizas de guerra."
+        "name": "Llamas del megalómano",
+        "description": "Habilidad predeterminada. Imbuye la espada en llamas blasfemas y lanza una ráfaga de fuego hacia delante. No se puede sustituir por Cenizas de guerra."
       }
     ],
     "effects": [
@@ -105,20 +69,11 @@
       "system": "Piedras de forja"
     },
     "canChangeAffinity": true,
-    "protection": {
-      "standard": {
-        "physical": 65,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "stability": 42
-      }
-    },
+    "protection": {},
     "skills": [
       {
         "name": "Garra de león",
-        "description": "Habilidad predeterminada. Se puede sustituir por otras Cenizas de guerra compatibles."
+        "description": "Habilidad predeterminada. Ejecuta una voltereta hacia delante y golpea al enemigo con el arma. Se puede sustituir por otras Cenizas de guerra compatibles."
       }
     ],
     "effects": []
@@ -129,20 +84,229 @@
       "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
-    "protection": {
-      "standard": {
-        "physical": 57,
-        "magic": 63,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "stability": 44
-      }
-    },
+    "protection": {},
     "skills": [
       {
         "name": "Espadón de luz lunar",
-        "description": "Habilidad predeterminada. No se puede sustituir por Cenizas de guerra."
+        "description": "Habilidad predeterminada. Imbuye la hoja en luz lunar, aumenta temporalmente el daño mágico y permite lanzar proyectiles de luz lunar con los ataques cargados. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "deathspoker": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combustión de llama espectral",
+        "description": "Habilidad predeterminada. Enciende la punta del arma con llamas espectrales. El ataque ligero posterior extiende las llamas por el suelo, mientras que el ataque fuerte provoca una gran explosión. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "flamberge": {
+    "weight": 10.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "forkedgreatsword": {
+    "weight": 9.0,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón y tajo vertical",
+        "description": "Habilidad predeterminada. Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  "gargoylesblackblade": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Corte de adipocira",
+        "description": "Habilidad predeterminada. Alza el arma y ejecuta un corte que lanza un proyectil sagrado. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": [
+      "El proyectil de su habilidad drena gradualmente los PS del enemigo."
+    ]
+  },
+  "gargoylesgreatsword": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Corte de vacío",
+        "description": "Habilidad predeterminada. Carga el arma y lanza un proyectil cortante de vacío a distancia. Se puede sustituir por otras Cenizas de guerra compatibles."
+      }
+    ],
+    "effects": []
+  },
+  {
+  "goldenordergreatsword": {
+    "weight": 10.0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Establecer orden",
+        "description": "Habilidad predeterminada. Alza el arma a modo de saludo para desatar una explosión dorada. Después, permite lanzar ondas de luz dorada. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos que viven en la muerte."
+    ]
+  },
+  "greatswordofdamnation": {
+    "weight": 8.0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ensartado dorado",
+        "description": "Habilidad predeterminada. Salta y ensarta al enemigo desde arriba. Si acierta, las púas del arma se despliegan para atormentarlo desde dentro; si falla, una segunda acción permite lanzar las púas por la zona. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "greatswordofsolitude": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo lunar solitario",
+        "description": "Habilidad predeterminada. Ejecuta un potente tajo descendente que lanza un arco de luz hacia delante. Permite realizar un segundo tajo mediante un ataque fuerte. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "helphenssteeple": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llama espectral destructiva",
+        "description": "Habilidad predeterminada. Baña la hoja en llamas espectrales, aumentando temporalmente el daño mágico de los ataques y añadiendo acumulación de congelación. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "inseparablesword": {
+    "weight": 10.0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja sagrada",
+        "description": "Habilidad predeterminada. Imbuye el arma con energía sagrada y lanza un proyectil de hojas doradas. El encantamiento permanece activo durante un breve periodo. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos que viven en la muerte."
+    ]
+  },
+  {
+  "leontielsgreatsword": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Muleta",
+        "description": "Habilidad predeterminada. Extiende un paño rojo para incitar al enemigo a atacar. Permite esquivar sus golpes mediante ataques normales o potentes y contraatacar. Los ataques potentes pueden cargarse para aumentar su fuerza. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "maraisexecutionerssword": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Espada danzante de Eochaid",
+        "description": "Habilidad predeterminada. Imbuye la espada de energía y la lanza hacia delante en un ataque giratorio que inflige daño continuamente. Puede cargarse para aumentar su alcance y duración. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "ordovissgreatsword": {
+    "weight": 12.0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Vórtice de Ordovis",
+        "description": "Habilidad predeterminada. Canaliza el poder del crisol primigenio para hacer girar la espada en el aire antes de estrellarla contra el suelo. Puede cargarse para aumentar su potencia. No se puede sustituir por Cenizas de guerra."
+      }
+    ],
+    "effects": []
+  },
+  "sacredrelicsword": {
+    "weight": 11.0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ola de oro",
+        "description": "Habilidad predeterminada. Alza la espada y libera una amplia onda de energía dorada que avanza hacia delante e inflige daño sagrado a los enemigos. No se puede sustituir por Cenizas de guerra."
       }
     ],
     "effects": []
