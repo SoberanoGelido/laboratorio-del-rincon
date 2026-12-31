@@ -357,6 +357,21 @@
     ],
     "effects": []
   },
+  "commandersstandard": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estandarte de reunión",
+        "description": "Despliega un estandarte de guerra que aumenta la potencia de ataque y la defensa del portador y de los aliados cercanos."
+      }
+    ],
+    "effects": []
+  },
   "cranialvesselcandlestand": {
     "weight": 12.5,
     "upgrade": {
@@ -813,6 +828,21 @@
       {
         "name": "Tajo giratorio",
         "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": []
+  },
+  "gargoylesblackhalberd": {
+    "weight": 12,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
       }
     ],
     "effects": []
@@ -1761,6 +1791,21 @@
     ],
     "effects": []
   },
+  "polebladeofthebud": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Purificación de Romina",
+        "description": "Imbuye la hoja en forma de brote con mariposas de putrefacción roja y ejecuta dos grandes tajos en barrido."
+      }
+    ],
+    "effects": []
+  },
   "rakshasasgreatkatana": {
     "weight": 9.5,
     "upgrade": {
@@ -2082,6 +2127,21 @@
     ],
     "effects": []
   },
+  "spiritglaive": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo del rencor",
+        "description": "Gira y acuchilla a los enemigos mientras invoca espíritus vengativos que los persiguen. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+      }
+    ],
+    "effects": []
+  },
   "spiritsword": {
     "weight": 2.5,
     "upgrade": {
@@ -2265,6 +2325,38 @@
       }
     ],
     "effects": []
+  },
+  "vulgarMilitiaSaw": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+      }
+    ],
+    "effects": []
+  },
+  "vulgarMilitiaShotel": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+      }
+    ],
+    "effects": [
+      "Sus ataques pueden atravesar la guardia enemiga."
+    ]
   },
   "warpick": {
     "weight": 2.5,
