@@ -2051,5 +2051,110 @@
       }
     ],
     "effects": []
+  },
+  "flail": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Cadena giratoria",
+        "description": "Hace girar rápidamente la cabeza del mayal para atacar. Puedes encadenar ataques normales o fuertes para continuar el movimiento."
+      }
+    ],
+    "effects": []
+  },
+  "nightriderflail": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Cadena giratoria",
+        "description": "Hace girar rápidamente la cabeza del mayal para atacar. Puedes encadenar ataques normales o fuertes para continuar el movimiento."
+      }
+    ],
+    "effects": []
+  },
+  "chainlinkflail": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Cadena giratoria",
+        "description": "Hace girar rápidamente la cabeza del mayal para atacar. Puedes encadenar ataques normales o fuertes para continuar el movimiento."
+      }
+    ],
+    "effects": []
+  },
+  "familyheads": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rencor familiar",
+        "description": "Hace sonar suavemente las cabezas de cobre para invocar espíritus vengativos que persiguen a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "bastardsstars": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Nube de estrellas",
+        "description": "Imbuye las estrellas de los innatos de poder mágico para ejecutar un movimiento de barrido. Deja a su paso una oscura nube de estrellas que permanece un instante antes de estallar."
+      }
+    ],
+    "effects": []
+  },
+  "serpentflail": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Arde, sierpe",
+        "description": "Prende una llama en el interior de las serpientes para potenciar temporalmente los ataques de fuego. Mientras está activa, los ataques fuertes y otros golpes contra el suelo provocan una explosión."
+      }
+    ],
+    "effects": []
+  },
+  "goldenorderflail": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ira de la causalidad",
+        "description": "Concede el poder de la rueda de la causalidad. Las activaciones posteriores permiten lanzar un ataque cuya potencia aumenta según el daño recibido."
+      }
+    ],
+    "effects": []
   }
 }
