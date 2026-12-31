@@ -3630,5 +3630,93 @@
     "effects": [
       "Potencia un 10 % las hechicerías de muerte."
     ]
+  },
+  "albinauricstaff": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Su escalado en Arcano aumenta la acumulación de hemorragia de las hechicerías que aplican este estado."
+    ]
+  },
+  "rottencrystalstaff": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 10 % las hechicerías de cristal.",
+      "Acumula 50 de putrefacción escarlata al golpear físicamente."
+    ]
+  },
+  "staffoftheguilty": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 20 % las hechicerías de espinas.",
+      "Acumula 45 de hemorragia al golpear físicamente."
+    ]
+  },
+  "maternalstaff": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 15 % las hechicerías de dedos.",
+      "Su escalado en Arcano aumenta la acumulación de hemorragia de las hechicerías que aplican este estado."
+    ]
+  },
+  "staffofthegreatbeyond": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Permite lanzar tanto hechicerías como encantamientos."
+    ]
   }
 }
