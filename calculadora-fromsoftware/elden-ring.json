@@ -2767,5 +2767,95 @@
     "effects": [
       "Aumenta un 20 % el daño de los Arpones de Igon mientras el arco está en una mano activa."
     ]
+  },
+  "harpbow": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Aluvión",
+        "description": "Dispara una rápida sucesión de flechas."
+      }
+    ],
+    "effects": []
+  },
+  "compositebow": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": []
+  },
+  "shortbow": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Aluvión",
+        "description": "Dispara una rápida sucesión de flechas."
+      }
+    ],
+    "effects": []
+  },
+  "misbegottenshortbow": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Aluvión",
+        "description": "Dispara una rápida sucesión de flechas."
+      }
+    ],
+    "effects": []
+  },
+  "redbranchshortbow": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Aluvión",
+        "description": "Dispara una rápida sucesión de flechas."
+      }
+    ],
+    "effects": []
+  },
+  "bonebow": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo de rencor",
+        "description": "Imbuye las flechas con espíritus vengativos y dispara una ráfaga de proyectiles que persiguen a los enemigos."
+      }
+    ],
+    "effects": []
   }
 }
