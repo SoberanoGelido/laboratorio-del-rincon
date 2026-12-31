@@ -181,6 +181,23 @@
     ],
     "effects": []
   },
+  "beastrepellenttorch": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ataque con antorcha",
+        "description": "Embiste con la antorcha hacia delante para prender fuego al enemigo. Esta habilidad es especialmente efectiva contra los enemigos débiles ante el fuego."
+      }
+    ],
+    "effects": [
+      "Evita que determinadas bestias salvajes se vuelvan hostiles mientras está encendida, siempre que no las ataques."
+    ]
+  },
   "blacksteelgreathammer": {
     "weight": 12,
     "upgrade": {
@@ -892,6 +909,21 @@
     ],
     "effects": []
   },
+  "ghostflametorch": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ataque con antorcha",
+        "description": "Embiste con la antorcha hacia delante para prender fuego al enemigo. Esta habilidad es especialmente efectiva contra los enemigos débiles ante el fuego."
+      }
+    ],
+    "effects": []
+  },
   "glaive": {
     "weight": 10,
     "upgrade": {
@@ -1320,6 +1352,21 @@
     ],
     "effects": []
   },
+  "lamentingvisage": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Venda de la felicidad",
+        "description": "Balancea la cabeza mientras le cubres los ojos y emite un gemido de lamento que hace que seas temporalmente más difícil de ver."
+      }
+    ],
+    "effects": []
+  },
   "largeclub": {
     "weight": 8.5,
     "upgrade": {
@@ -1631,6 +1678,21 @@
       {
         "name": "Colmillo perforador",
         "description": "Mantén la hoja en posición horizontal y lánzate hacia delante con una embestida capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "nanayastorch": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llama frenética debilitante",
+        "description": "Sostiene la antorcha al frente y escupe una llama frenética que provoca locura tanto a los enemigos atrapados en su área de efecto como al propio usuario. Puede mantenerse pulsada y utilizarse en movimiento."
       }
     ],
     "effects": []
@@ -2018,6 +2080,23 @@
     ],
     "effects": []
   },
+  "sentrystorch": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ataque con antorcha",
+        "description": "Embiste con la antorcha hacia delante para prender fuego al enemigo. Esta habilidad es especialmente efectiva contra los enemigos débiles ante el fuego."
+      }
+    ],
+    "effects": [
+      "Permite ver a determinados enemigos que normalmente permanecen invisibles, como las Asesinas de los Cuchillos Negros."
+    ]
+  },
   "serpentboneblade": {
     "weight": 7,
     "upgrade": {
@@ -2189,6 +2268,21 @@
       "Inflige un 30 % más de daño a los enemigos de gravedad."
     ]
   },
+  "steelwiretorch": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Aliento de fuego",
+        "description": "Sopla la llama de la antorcha para extenderla en un amplio arco frente a ti. Las llamas permanecen ardiendo en el suelo durante un breve periodo."
+      }
+    ],
+    "effects": []
+  },
   "stoneclub": {
     "weight": 7,
     "upgrade": {
@@ -2200,6 +2294,21 @@
       {
         "name": "Patada",
         "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "sttrinatorch": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Fuego del dormitar",
+        "description": "Sopla la llama del candelabro para crear una corriente de fuego morado que cubre el suelo frente a ti. Sus llamas tienen un efecto soporífero sobre los enemigos."
       }
     ],
     "effects": []
@@ -2232,6 +2341,21 @@
       {
         "name": "Tajo de brujería",
         "description": "Sujeta la espada a la altura del pecho e imbúyela de la oscuridad de la Noche antes de desatar una serie de ataques incorpóreos que no pueden bloquearse. Puedes cargar la habilidad para aumentar su potencia."
+      }
+    ],
+    "effects": []
+  },
+  "torch": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ataque con antorcha",
+        "description": "Embiste con la antorcha hacia delante para prender fuego al enemigo. Esta habilidad es especialmente efectiva contra los enemigos débiles ante el fuego."
       }
     ],
     "effects": []
