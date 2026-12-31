@@ -1558,5 +1558,247 @@
     "effects": [
       "Su daño sagrado innato se potencia al imbuir el arma con poder sagrado."
     ]
+  },
+  "mace": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "club": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Emite un rugido bestial que aumenta el poder de ataque. Mientras está activo, los ataques fuertes se transforman en salvajes combos."
+      }
+    ],
+    "effects": []
+  },
+  "curvedclub": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Emite un rugido bestial que aumenta el poder de ataque. Mientras está activo, los ataques fuertes se transforman en salvajes combos."
+      }
+    ],
+    "effects": []
+  },
+  "warpick": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "morningstar": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "varresbouquet": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tributo de sangre",
+        "description": "Gira para acumular potencia y desata una ráfaga de embestidas que absorben la sangre y los puntos de salud del objetivo."
+      }
+    ],
+    "effects": []
+  },
+  "spikedclub": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Emite un rugido bestial que aumenta el poder de ataque. Mientras está activo, los ataques fuertes se transforman en salvajes combos."
+      }
+    ],
+    "effects": []
+  },
+  "hammer": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "monksflamemace": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "envoyshorn": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Burbuja oracular",
+        "description": "Toca el cuerno para liberar una burbuja mágica que flota suavemente por el aire hacia su objetivo."
+      }
+    ],
+    "effects": []
+  },
+  "scepteroftheallknowing": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Conocimiento ante todo",
+        "description": "Alza el cetro para manifestar el reino del Omnisciente, reduciendo la negación de daño mágico y sagrado de quienes se encuentren en el área, incluido quien utiliza la habilidad."
+      }
+    ],
+    "effects": []
+  },
+  "noxflowinghammer": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Forma líquida",
+        "description": "Transforma temporalmente el arma en metal líquido. Blande el martillo como si fuera un látigo para barrer a los enemigos cercanos y termina golpeándolos con su cabeza en forma de lágrima."
+      }
+    ],
+    "effects": []
+  },
+  "ringedfinger": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Toba poderosa",
+        "description": "Hincha el dedo y lo dobla para acumular fuerza antes de lanzar un potente golpe contra los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "stoneclub": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "marikashammer": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Destructor del oro",
+        "description": "Salta y, mientras está en el aire, imbuye el fragmento de runa de luz antes de estrellarlo con fuerza contra el suelo."
+      }
+    ],
+    "effects": []
+  },
+  "flowerstonegavel": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Dracorrayo florido",
+        "description": "Invoca un relámpago rojo de los dragones antiguos para golpear al objetivo y reducir temporalmente su negación de daño de rayo. Puede cargarse para aumentar su potencia."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
+    ]
   }
 }
