@@ -1,0 +1,99 @@
+{
+  "elden-ring": {
+    "catalysts": {
+      "astrologersstaff": {
+        "type": "sorcery"
+      },
+      "academyglintstonestaff": {
+        "type": "sorcery"
+      },
+      "azursglintstonestaff": {
+        "type": "sorcery"
+      },
+      "carianglintbladestaff": {
+        "type": "sorcery"
+      },
+      "carianglintstonestaff": {
+        "type": "sorcery"
+      },
+      "carianregalscepter": {
+        "type": "sorcery"
+      },
+      "crystalstaff": {
+        "type": "sorcery"
+      },
+      "demihumanqueensstaff": {
+        "type": "sorcery"
+      },
+      "diggersstaff": {
+        "type": "sorcery"
+      },
+      "gelmirglintstonestaff": {
+        "type": "sorcery"
+      },
+      "glintstonestaff": {
+        "type": "sorcery"
+      },
+      "lusatsglintstonestaff": {
+        "type": "sorcery"
+      },
+      "meteorite staff": {
+        "type": "sorcery"
+      },
+      "princeofdeathsstaff": {
+        "type": "sorcery"
+      },
+      "rottencrystalstaff": {
+        "type": "sorcery"
+      },
+      "staffoftheguilty": {
+        "type": "sorcery"
+      },
+      "staffofloss": {
+        "type": "sorcery"
+      },
+      "maternalstaff": {
+        "type": "sorcery"
+      },
+      "staffofthegreatbeyond": {
+        "type": "both"
+      },
+      "fingerseal": {
+        "type": "incantation"
+      },
+      "godslayersseal": {
+        "type": "incantation"
+      },
+      "giantsseal": {
+        "type": "incantation"
+      },
+      "gravelstoneseal": {
+        "type": "incantation"
+      },
+      "erdtreeseal": {
+        "type": "incantation"
+      },
+      "goldenorderseal": {
+        "type": "incantation"
+      },
+      "dragoncommunionseal": {
+        "type": "incantation"
+      },
+      "clawmarkseal": {
+        "type": "incantation"
+      },
+      "frenziedflameseal": {
+        "type": "incantation"
+      },
+      "dryleafseal": {
+        "type": "incantation"
+      },
+      "fireknightsseal": {
+        "type": "incantation"
+      },
+      "spiraltreeseal": {
+        "type": "incantation"
+      }
+    }
+  }
+}
