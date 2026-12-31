@@ -3165,5 +3165,35 @@
     "effects": [
       "Sus ataques fuertes hacen girar las cuchillas de la rueda durante un breve periodo, infligiendo daño adicional."
     ]
+  },
+  "dryleafarts": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estallido de palma",
+        "description": "Imbuye la mano con energía antes de realizar un golpe con la palma para desatar una ráfaga explosiva. Carga el ataque para reforzar la potencia y el impacto."
+      }
+    ],
+    "effects": []
+  },
+  "danesfootwork": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estallido de palma",
+        "description": "Imbuye la mano con energía antes de realizar un golpe con la palma para desatar una ráfaga explosiva. Carga el ataque para reforzar la potencia y el impacto."
+      }
+    ],
+    "effects": []
   }
 }
