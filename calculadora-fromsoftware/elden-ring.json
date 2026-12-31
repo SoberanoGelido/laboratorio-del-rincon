@@ -2326,7 +2326,7 @@
     ],
     "effects": []
   },
-  "vulgarMilitiaSaw": {
+  "vulgarmilitiasaw": {
     "weight": 8,
     "upgrade": {
       "system": "Piedras de forja"
@@ -2341,7 +2341,7 @@
     ],
     "effects": []
   },
-  "vulgarMilitiaShotel": {
+  "vulgarmilitiashotel": {
     "weight": 8,
     "upgrade": {
       "system": "Piedras de forja"
