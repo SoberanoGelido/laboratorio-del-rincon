@@ -3921,7 +3921,7 @@
       "Potencia un 20 % los encantamientos espirales."
     ]
   },
-  "firesparkperfume": {
+  "firesparkperfumebottle": {
     "weight": 1,
     "upgrade": {
       "system": "Piedras de forja"
@@ -3936,7 +3936,7 @@
     ],
     "effects": []
   },
-  "deadlypoisonperfume": {
+  "deadlypoisonperfumebottle": {
     "weight": 1,
     "upgrade": {
       "system": "Umbrapiedras de forja"
@@ -3951,7 +3951,7 @@
     ],
     "effects": []
   },
-  "chillingperfume": {
+  "chillingperfumebottle": {
     "weight": 1,
     "upgrade": {
       "system": "Piedras de forja"
@@ -3966,7 +3966,7 @@
     ],
     "effects": []
   },
-  "frenzyflameperfume": {
+  "frenzyflameperfumebottle": {
     "weight": 1,
     "upgrade": {
       "system": "Piedras de forja"
@@ -3981,7 +3981,7 @@
     ],
     "effects": []
   },
-  "lightningperfume": {
+  "lightningperfumebottle": {
     "weight": 1,
     "upgrade": {
       "system": "Piedras de forja"
