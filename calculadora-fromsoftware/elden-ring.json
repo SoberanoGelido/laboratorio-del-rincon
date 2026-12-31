@@ -4269,5 +4269,50 @@
       }
     ],
     "effects": []
+  },
+  "carianthrustingshield": {
+    "weight": 10.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Arremetida con escudo",
+        "description": "Una habilidad que utiliza el escudo para atacar. Vuelve a pulsar para realizar hasta tres ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "duelingshield": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Arremetida con escudo",
+        "description": "Una habilidad que utiliza el escudo para atacar. Vuelve a pulsar para realizar hasta tres ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "ritualthrustingshield": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Arremetida con escudo",
+        "description": "Una habilidad que utiliza el escudo para atacar. Vuelve a pulsar para realizar hasta tres ataques adicionales."
+      }
+    ],
+    "effects": []
   }
 }
