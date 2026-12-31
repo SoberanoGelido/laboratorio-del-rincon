@@ -2949,5 +2949,82 @@
       }
     ],
     "effects": []
+  },
+  "rottenstaff": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Culada del Árbol Áureo",
+        "description": "Salta a gran altura e impacta con fuerza contra el suelo situado frente a ti. La caída genera ondas de choque doradas en todas las direcciones."
+      }
+    ],
+    "effects": []
+  },
+  "envoysgreathorn": {
+    "weight": 19.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Gran burbuja oracular",
+        "description": "Toca el cuerno para liberar una enorme burbuja mágica que flota suavemente por el aire hacia su objetivo."
+      }
+    ],
+    "effects": []
+  },
+  "dragonclaw": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
+    ]
+  },
+  "greatclub": {
+    "weight": 17,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tierra Dorada",
+        "description": "Embiste el suelo con el arma y reúne energía para desatar una explosión de poder sagrado que genera dardos dorados. Puede realizarse un ataque potente adicional para ejecutar un barrido con el arma."
+      }
+    ],
+    "effects": []
+  },
+  "duelistgreataxe": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
   }
 }
