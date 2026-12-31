@@ -1434,5 +1434,129 @@
       }
     ],
     "effects": []
+  },
+  "twinblade": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": []
+  },
+  "twinnedknightswords": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": []
+  },
+  "godskinpeeler": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tornado de la llama negra",
+        "description": "Gira el arma sobre la cabeza y la clava en el suelo para generar un vórtice de llamas negras. Puede mantenerse pulsada para prolongar el tornado."
+      }
+    ],
+    "effects": []
+  },
+  "gargoylestwinblade": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": []
+  },
+  "eleonoraspoleblade": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Flosanguino danzante",
+        "description": "Salta hacia el enemigo y ejecuta una ráfaga de ataques en forma de torbellino. Una segunda activación prolonga el ataque y termina con una evasión."
+      }
+    ],
+    "effects": []
+  },
+  "gargoylesblackblades": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": []
+  },
+  "euporia": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Vórtice de Euporia",
+        "description": "Hace girar el arma y lanza varios tajos hacia delante. Su potencia depende del lustre acumulado y consume todo el lustre al utilizarse."
+      }
+    ],
+    "effects": [
+      "Recupera su lustre al infligir daño a los enemigos; cuanto mayor sea el lustre, más potente será su habilidad. No puede recuperarlo al dañar a los enemigos que viven en la muerte."
+    ]
+  },
+  "blacksteeltwinblade": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": [
+      "Su daño sagrado innato se potencia al imbuir el arma con poder sagrado."
+    ]
   }
 }
