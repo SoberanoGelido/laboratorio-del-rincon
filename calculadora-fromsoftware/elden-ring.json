@@ -3920,5 +3920,80 @@
     "effects": [
       "Potencia un 20 % los encantamientos espirales."
     ]
+  },
+  "firesparkperfume": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta la pierna y propina una fuerte patada al enemigo. Es eficaz contra enemigos con escudo y puede hacer que pierdan el equilibrio."
+      }
+    ],
+    "effects": []
+  },
+  "deadlypoisonperfume": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rociado de veneno mortal",
+        "description": "Libera una nube de veneno mortal alrededor del usuario, que provoca una rápida acumulación de veneno en los enemigos atrapados en ella y también en el propio usuario."
+      }
+    ],
+    "effects": []
+  },
+  "chillingperfume": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta la pierna y propina una fuerte patada al enemigo. Es eficaz contra enemigos con escudo y puede hacer que pierdan el equilibrio."
+      }
+    ],
+    "effects": []
+  },
+  "frenzyflameperfume": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta la pierna y propina una fuerte patada al enemigo. Es eficaz contra enemigos con escudo y puede hacer que pierdan el equilibrio."
+      }
+    ],
+    "effects": []
+  },
+  "lightningperfume": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta la pierna y propina una fuerte patada al enemigo. Es eficaz contra enemigos con escudo y puede hacer que pierdan el equilibrio."
+      }
+    ],
+    "effects": []
   }
 }
