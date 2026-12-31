@@ -3089,23 +3089,6 @@
       "Inflige un 20 % más de daño a los enemigos de gravedad."
     ]
   },
-  "ghizawheel": {
-    "weight": 19,
-    "upgrade": {
-      "system": "Umbrapiedras de forja"
-    },
-    "canChangeAffinity": false,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Rueda giratoria",
-        "description": "Golpea la rueda contra el suelo para hacerla girar a gran velocidad. Mantén pulsado el botón para prolongar el giro y empujarla contra los enemigos mientras caminas."
-      }
-    ],
-    "effects": [
-      "Sus ataques fuertes hacen girar las cuchillas de la rueda durante un breve periodo, infligiendo daño adicional."
-    ]
-  },
   "gazingfinger": {
     "weight": 15,
     "upgrade": {
@@ -3165,5 +3148,22 @@
       }
     ],
     "effects": []
+  },
+  "ghizaswheel": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rueda giratoria",
+        "description": "Golpea la rueda contra el suelo para hacerla girar a gran velocidad. Mantén pulsado el botón para prolongar el giro y empujarla contra los enemigos mientras caminas."
+      }
+    ],
+    "effects": [
+      "Sus ataques fuertes hacen girar las cuchillas de la rueda durante un breve periodo, infligiendo daño adicional."
+    ]
   }
 }
