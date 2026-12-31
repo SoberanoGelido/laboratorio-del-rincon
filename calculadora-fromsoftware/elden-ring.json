@@ -2686,5 +2686,86 @@
       }
     ],
     "effects": []
+  },
+  "greatbow": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "De punta en el blanco",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": []
+  },
+  "golemgreatbow": {
+    "weight": 14.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "De punta en el blanco",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": []
+  },
+  "erdtreegreatbow": {
+    "weight": 11,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "De punta en el blanco",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": [
+      "El daño de todas las flechas se beneficia de la Fe y potencia especialmente las flechas imbuidas de daño sagrado."
+    ]
+  },
+  "liongreatbow": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lluvia de Radahn",
+        "description": "Dispara una lluvia de flechas al cielo que cae sobre los enemigos cercanos."
+      }
+    ],
+    "effects": [
+      "Aumenta un 20 % el daño de las Lanzas de Radahn mientras el arco está en una mano activa."
+    ]
+  },
+  "igonsgreatbow": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "De punta en el blanco",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": [
+      "Aumenta un 20 % el daño de los Arpones de Igon mientras el arco está en una mano activa."
+    ]
   }
 }
