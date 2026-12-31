@@ -16,6 +16,21 @@
       "Inflige un 20 % más de daño a los enemigos de gravedad."
     ]
   },
+  "albinauricbow": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": []
+  },
   "ancientmeteoricoregreatsword": {
     "weight": 22,
     "upgrade": {
@@ -30,6 +45,23 @@
       }
     ],
     "effects": []
+  },
+  "ansbachslongbow": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo en abanico",
+        "description": "Dispara varias flechas en un amplio abanico."
+      }
+    ],
+    "effects": [
+      "Utiliza un conjunto de movimientos similar al de los arcos ligeros, pese a pertenecer a la categoría de arcos."
+    ]
   },
   "antspurrapier": {
     "weight": 3,
@@ -196,6 +228,23 @@
     ],
     "effects": [
       "Evita que determinadas bestias salvajes se vuelvan hostiles mientras está encendida, siempre que no las ataques."
+    ]
+  },
+  "blackbow": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Aluvión",
+        "description": "Dispara una rápida sucesión de flechas."
+      }
+    ],
+    "effects": [
+      "Aunque pertenece a la categoría de arcos, utiliza un conjunto de movimientos similar al de los arcos ligeros."
     ]
   },
   "blacksteelgreathammer": {
@@ -615,6 +664,23 @@
       }
     ],
     "effects": []
+  },
+  "erdtreebow": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": [
+      "El daño de las flechas se beneficia de la Fe y potencia especialmente las flechas que infligen daño sagrado."
+    ]
   },
   "estoc": {
     "weight": 4.5,
@@ -1275,6 +1341,23 @@
     ],
     "effects": []
   },
+  "hornbow": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": [
+      "Imbuye las flechas con daño mágico. Su distribución de daño lo hace especialmente eficaz al utilizar flechas imbuidas de magia."
+    ]
+  },
   "hornedwarriorsgreatsword": {
     "weight": 13,
     "upgrade": {
@@ -1408,6 +1491,21 @@
       {
         "name": "Pisotón y tajo vertical",
         "description": "Adopta una posición baja para resistir los ataques enemigos y ejecuta un potente golpe ascendente."
+      }
+    ],
+    "effects": []
+  },
+  "longbow": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
       }
     ],
     "effects": []
@@ -1868,6 +1966,23 @@
     ],
     "effects": []
   },
+  "pulleybow": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
+      }
+    ],
+    "effects": [
+      "Aumenta considerablemente el alcance de los disparos, permitiendo alcanzar objetivos desde mayor distancia."
+    ]
+  },
   "rakshasasgreatkatana": {
     "weight": 9.5,
     "upgrade": {
@@ -2108,6 +2223,21 @@
       {
         "name": "Tajo doble",
         "description": "Ejecuta un tajo cruzado desde una posición baja. Puedes encadenar hasta dos ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "serpentbow": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Disparo poderoso",
+        "description": "Tensa el arco al máximo para realizar un disparo más potente."
       }
     ],
     "effects": []
