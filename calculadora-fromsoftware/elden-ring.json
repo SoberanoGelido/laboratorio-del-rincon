@@ -2980,23 +2980,6 @@
     ],
     "effects": []
   },
-  "dragonclaw": {
-    "weight": 16,
-    "upgrade": {
-      "system": "Umbrapiedras de forja"
-    },
-    "canChangeAffinity": false,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Indómito",
-        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
-      }
-    ],
-    "effects": [
-      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
-    ]
-  },
   "greatclub": {
     "weight": 17,
     "upgrade": {
@@ -3026,5 +3009,22 @@
       }
     ],
     "effects": []
+  },
+  "dragongreatclaw": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
+    ]
   }
 }
