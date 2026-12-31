@@ -2857,5 +2857,22 @@
       }
     ],
     "effects": []
+  },
+  "bloodfiendsarm": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Sus ataques fuertes generan una salpicadura de sangre que alcanza un área adicional, aumenta el daño de aplomo y aplica un 70 % de la acumulación del estado alterado del arma (90 % si el ataque está cargado)."
+    ]
   }
 }
