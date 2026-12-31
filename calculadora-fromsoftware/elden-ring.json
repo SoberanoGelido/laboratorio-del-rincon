@@ -1800,5 +1800,256 @@
     "effects": [
       "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
     ]
+  },
+  "cranialvesselcandlestand": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Oleada de fe",
+        "description": "Enciende las llamas del arma y la eleva para lanzar bolas de fuego en todas direcciones. Puede repetirse para continuar el ataque."
+      }
+    ],
+    "effects": []
+  },
+  "devourerscepter": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Devorador de mundos",
+        "description": "Carga el arma con magia y golpea el suelo para absorber los PS de los enemigos cercanos."
+      }
+    ],
+    "effects": []
+  },
+  "celebrantsskull": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+      }
+    ],
+    "effects": [
+      "Otorga 20 runas por cada impacto acertado."
+    ]
+  },
+  "envoyslonghorn": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lluvia de burbujas",
+        "description": "Toca el cuerno para liberar una espuma de burbujas mágicas que flotan antes de caer sobre los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "curvedgreatclub": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+      }
+    ],
+    "effects": []
+  },
+  "greatstars": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Recupera una pequeña cantidad de PS cada vez que golpea a un enemigo."
+    ]
+  },
+  "greathornhammer": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+      }
+    ],
+    "effects": [
+      "Recupera PS al derrotar enemigos."
+    ]
+  },
+  "beastclawgreathammer": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Garra de bestia majestuosa",
+        "description": "Golpea el suelo para desgarrarlo con las cinco garras bestiales del arma."
+      }
+    ],
+    "effects": []
+  },
+  "greatmace": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "battlehammer": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido jactancioso",
+        "description": "Lanza un rugido que aumenta la potencia de ataque, la defensa y la velocidad de recuperación de resistencia."
+      }
+    ],
+    "effects": []
+  },
+  "rottenbattlehammer": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido jactancioso",
+        "description": "Lanza un rugido que aumenta la potencia de ataque, la defensa y la velocidad de recuperación de resistencia."
+      }
+    ],
+    "effects": []
+  },
+  "brickhammer": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+      }
+    ],
+    "effects": []
+  },
+  "pickaxe": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "largeclub": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+      }
+    ],
+    "effects": []
+  },
+  "blacksteelgreathammer": {
+    "weight": 12,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Su daño sagrado innato se potencia al imbuir el arma con poder sagrado.",
+      "Los contraataques de guardia liberan una explosión de poder sagrado."
+    ]
+  },
+  "smithscriptgreathammer": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Permite lanzar el martillo con los ataques fuertes y los ataques fuertes en carrera."
+    ]
   }
 }
