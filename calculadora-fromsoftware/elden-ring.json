@@ -3995,5 +3995,279 @@
       }
     ],
     "effects": []
+  },
+  "dagger": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "parryingdagger": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía el ataque de un enemigo en el momento justo para dejarlo desequilibrado y abrir la posibilidad de asestar un golpe crítico."
+      }
+    ],
+    "effects": []
+  },
+  "misericorde": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "greatknife": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "bloodstaineddagger": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "erdsteeldagger": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "fireknightsshortsword": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "wakizashi": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "maingauche": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía el ataque de un enemigo en el momento justo para dejarlo desequilibrado y abrir la posibilidad de asestar un golpe crítico."
+      }
+    ],
+    "effects": []
+  },
+  "celebrantssickle": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": [
+      "Otorga 10 runas por cada impacto."
+    ]
+  },
+  "ivorysickle": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "crystalknife": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "scorpionsstinger": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estocada repetida",
+        "description": "Adopta una postura de estocada y lanza una serie de ataques rápidos y consecutivos hacia delante."
+      }
+    ],
+    "effects": []
+  },
+  "cinquedea": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": [
+      "Aumenta un 10 % el daño de los encantamientos bestiales."
+    ]
+  },
+  "glintstonekris": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Dardo de piedra refulgente",
+        "description": "Dispara un proyectil mágico de piedra refulgente. Si se mantiene pulsado el botón de habilidad, puede cargarse para aumentar su potencia y continuar con un ataque de estocada."
+      }
+    ],
+    "effects": []
+  },
+  "reduvia": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja sangrienta de Reduvia",
+        "description": "Forma una hoja de sangre y la lanza hacia delante. Puede utilizarse repetidamente y permite lanzar varios proyectiles consecutivos."
+      }
+    ],
+    "effects": []
+  },
+  "bladeofcalling": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja dorada",
+        "description": "Salta y lanza una hoja de luz dorada que inflige daño sagrado y empuja a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "blackknife": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja de la Muerte",
+        "description": "Salta y lanza un proyectil de energía que reduce temporalmente los PS máximos del objetivo y le inflige daño continuado."
+      }
+    ],
+    "effects": []
   }
 }
