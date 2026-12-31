@@ -2890,21 +2890,6 @@
     ],
     "effects": []
   },
-  "giantscrusher": {
-    "weight": 26.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Indómito",
-        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
-      }
-    ],
-    "effects": []
-  },
   "prelatesinfernocrozier": {
     "weight": 23.5,
     "upgrade": {
@@ -2920,21 +2905,6 @@
     ],
     "effects": []
   },
-  "avatarstaff": {
-    "weight": 20,
-    "upgrade": {
-      "system": "Umbrapiedras de forja"
-    },
-    "canChangeAffinity": false,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Culada del Árbol Áureo",
-        "description": "Salta y cae con fuerza sobre el suelo, generando ondas de choque doradas en todas las direcciones."
-      }
-    ],
-    "effects": []
-  },
   "watchdogsstaff": {
     "weight": 19,
     "upgrade": {
@@ -2946,6 +2916,36 @@
       {
         "name": "Hechicería del báculo pastoral",
         "description": "Canaliza magia en la piedra refulgente para crear proyectiles mágicos que persiguen automáticamente a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "giantcrusher": {
+    "weight": 26.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "staffoftheavatar": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Culada del Árbol Áureo",
+        "description": "Salta y cae con fuerza sobre el suelo, generando ondas de choque doradas en todas las direcciones."
       }
     ],
     "effects": []
