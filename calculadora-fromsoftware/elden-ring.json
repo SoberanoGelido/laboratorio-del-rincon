@@ -3547,5 +3547,88 @@
     "effects": [
       "Ofrece un escalado en Inteligencia muy elevado, pero aumenta un 50 % el consumo de PC de las hechicerías."
     ]
+  },
+  "carianregalscepter": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Arma giratoria",
+        "description": "Imbuye el cetro de magia, lo hace levitar frente a ti y girar violentamente para golpear repetidamente a los enemigos."
+      }
+    ],
+    "effects": [
+      "Potencia un 10 % las hechicerías de luna carianas."
+    ]
+  },
+  "glintstonestaff": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "staffofloss": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 30 % las hechicerías Cometa nocturno y Fragmento nocturno."
+    ]
+  },
+  "meteoritestaff": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "No se puede mejorar"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 30 % las hechicerías de gravedad."
+    ]
+  },
+  "princeofdeathsstaff": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este bastón no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 10 % las hechicerías de muerte."
+    ]
   }
 }
