@@ -4315,23 +4315,6 @@
     ],
     "effects": []
   },
-  "greatturtle_shell": {
-    "weight": 5.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Escudo barricada",
-        "description": "Refuerza el escudo para aumentar temporalmente su eficacia al bloquear."
-      }
-    ],
-    "effects": [
-      "Aumenta la recuperación de resistencia en 3 puntos por segundo."
-    ]
-  },
   "rivetedwoodenshield": {
     "weight": 3.5,
     "upgrade": {
@@ -4362,21 +4345,6 @@
     ],
     "effects": []
   },
-  "beastcrestwoodenshield": {
-    "weight": 3.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Elusión",
-        "description": "Realiza una maniobra evasiva con el escudo."
-      }
-    ],
-    "effects": []
-  },
   "eclipsecrestheater": {
     "weight": 3.5,
     "upgrade": {
@@ -4388,6 +4356,38 @@
       {
         "name": "Sin habilidad",
         "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "greatturtleshell": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Escudo barricada",
+        "description": "Refuerza el escudo para aumentar temporalmente su eficacia al bloquear."
+      }
+    ],
+    "effects": [
+      "Aumenta la recuperación de resistencia en 3 puntos por segundo."
+    ]
+  },
+  "beastcrestheater": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Elusión",
+        "description": "Realiza una maniobra evasiva con el escudo."
       }
     ],
     "effects": []
