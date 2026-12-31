@@ -60,7 +60,7 @@
       }
     ],
     "effects": [
-      "Utiliza un conjunto de movimientos similar al de los arcos ligeros, pese a pertenecer a la categoría de arcos."
+      "Utiliza las mismas animaciones que los arcos ligeros."
     ]
   },
   "antspurrapier": {
@@ -244,7 +244,7 @@
       }
     ],
     "effects": [
-      "Aunque pertenece a la categoría de arcos, utiliza un conjunto de movimientos similar al de los arcos ligeros."
+      "Utiliza las mismas animaciones que los arcos ligeros."
     ]
   },
   "blacksteelgreathammer": {
