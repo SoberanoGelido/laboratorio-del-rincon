@@ -3026,5 +3026,144 @@
     "effects": [
       "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
     ]
+  },
+  "rottengreataxe": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "axeofgodfrey": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido majestuoso",
+        "description": "Profiere un poderoso rugido y golpea el suelo para generar una onda de choque. Aumenta temporalmente el poder de ataque y transforma los ataques fuertes en movimientos especiales."
+      }
+    ],
+    "effects": []
+  },
+  "trollshammer": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido de trol",
+        "description": "Emite un intenso rugido que genera ondas de choque y hace retroceder a los enemigos cercanos. Puede seguirse de un ataque potente que estrella el arma contra el suelo."
+      }
+    ],
+    "effects": []
+  },
+  "fallingstarbeastjaw": {
+    "weight": 21.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rayo gravitatorio",
+        "description": "Imbuye la quijada de energía gravitatoria y lanza un relámpago que impacta a poca distancia. Puede utilizarse repetidamente."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los enemigos de gravedad."
+    ]
+  },
+  "ghizawheel": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rueda giratoria",
+        "description": "Golpea la rueda contra el suelo para hacerla girar a gran velocidad. Mantén pulsado el botón para prolongar el giro y empujarla contra los enemigos mientras caminas."
+      }
+    ],
+    "effects": [
+      "Sus ataques fuertes hacen girar las cuchillas de la rueda durante un breve periodo, infligiendo daño adicional."
+    ]
+  },
+  "gazingfinger": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Postración resentida",
+        "description": "Realiza una reverencia violenta con la protuberancia del dedo. Mantén la habilidad para acumular resentimiento y desatar una explosión de ira más potente."
+      }
+    ],
+    "effects": []
+  },
+  "shadowsunflowerblossom": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Cabezazo de girasol sombrío",
+        "description": "Golpea el suelo con la flor de un gran girasol sombrío y genera una onda expansiva aplastante. Puede repetirse para ejecutar hasta dos ataques adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "devoniashammer": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Vórtice de Devonia",
+        "description": "Hace girar el martillo con el poder del vórtice del Crisol y lo estrella contra el suelo para generar una onda expansiva. Puede cargarse para aumentar su potencia."
+      }
+    ],
+    "effects": []
+  },
+  "anvilhammer": {
+    "weight": 22,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lanzas de artes de herrería",
+        "description": "Golpea el suelo con el yunque al rojo vivo y, al levantarlo, invoca numerosas lanzas que desaparecen al instante."
+      }
+    ],
+    "effects": []
   }
 }
