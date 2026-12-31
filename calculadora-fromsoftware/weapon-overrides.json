@@ -1,0 +1,30 @@
+{
+  "elden-ring": {
+    "weapons": {
+      "idussword": {
+        "contentId": "tarnished-pack"
+      },
+      "heftyscimitar": {
+        "contentId": "tarnished-pack"
+      },
+      "leontielsgreatsword": {
+        "contentId": "tarnished-pack"
+      },
+      "reedgreatkatana": {
+        "contentId": "tarnished-pack"
+      },
+      "reversebladedsword": {
+        "contentId": "tarnished-pack"
+      },
+      "goldenorderflail": {
+        "contentId": "tarnished-pack"
+      },
+      "ritualthrustingshield": {
+        "contentId": "tarnished-pack"
+      },
+      "silvergroovedshield": {
+        "contentId": "tarnished-pack"
+      }
+    }
+  }
+}
