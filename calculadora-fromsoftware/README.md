@@ -4,6 +4,10 @@ Base de datos de armas y equipamiento para la Calculadora global de FromSoftware
 
 **Blog:** [El Rincón de Timeman](https://elrincondetimeman.blogspot.com/)
 
+## Datos auxiliares
+
+- `catalyst-overrides.json`: clasifica los catalizadores de Elden Ring para distinguir bastones (hechicerías), sellos (encantamientos) y el Bastón del más allá (ambos). Las claves son los identificadores normalizados de las armas.
+
 ## Fuentes y agradecimientos
 
 Este proyecto utiliza y consulta datos y herramientas creados por otras personas. Gracias a sus autores por compartir su trabajo:
