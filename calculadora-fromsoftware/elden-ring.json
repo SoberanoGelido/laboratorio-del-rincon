@@ -2874,5 +2874,80 @@
     "effects": [
       "Sus ataques fuertes generan una salpicadura de sangre que alcanza un área adicional, aumenta el daño de aplomo y aplica un 70 % de la acumulación del estado alterado del arma (90 % si el ataque está cargado)."
     ]
+  },
+  "golemshalberd": {
+    "weight": 21.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga hacia adelante",
+        "description": "Carga rápidamente hacia delante con el arma en la cadera y termina con una embestida. Puede mantenerse pulsado el botón para cubrir más distancia."
+      }
+    ],
+    "effects": []
+  },
+  "giantscrusher": {
+    "weight": 26.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "prelatesinfernocrozier": {
+    "weight": 23.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga de prelado",
+        "description": "Golpea el suelo para provocar una llamarada y después carga hacia delante, pudiendo prolongar la embestida."
+      }
+    ],
+    "effects": []
+  },
+  "avatarstaff": {
+    "weight": 20,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Culada del Árbol Áureo",
+        "description": "Salta y cae con fuerza sobre el suelo, generando ondas de choque doradas en todas las direcciones."
+      }
+    ],
+    "effects": []
+  },
+  "watchdogsstaff": {
+    "weight": 19,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hechicería del báculo pastoral",
+        "description": "Canaliza magia en la piedra refulgente para crear proyectiles mágicos que persiguen automáticamente a los enemigos."
+      }
+    ],
+    "effects": []
   }
 }
