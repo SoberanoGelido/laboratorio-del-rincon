@@ -3303,23 +3303,6 @@
     ],
     "effects": []
   },
-  "crepusblackkeycrossbow": {
-    "weight": 5,
-    "upgrade": {
-      "system": "Umbrapiedras de forja"
-    },
-    "canChangeAffinity": false,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Patada",
-        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
-      }
-    ],
-    "effects": [
-      "Tiene un alcance de 47, superior a los 42 habituales de las ballestas."
-    ]
-  },
   "pulleycrossbow": {
     "weight": 4,
     "upgrade": {
@@ -3382,6 +3365,23 @@
     ],
     "effects": [
       "Dispara diez saetas en forma de abanico; un mismo objetivo puede recibir hasta tres impactos."
+    ]
+  },
+  "crepussblackkeycrossbow": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": [
+      "Tiene un alcance de 47, superior a los 42 habituales de las ballestas."
     ]
   }
 }
