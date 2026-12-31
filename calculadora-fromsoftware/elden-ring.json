@@ -3748,9 +3748,7 @@
       }
     ],
     "effects": [
-      {
-        "description": "Potencia un 10 % los encantamientos matadioses."
-      }
+      "Potencia un 10 % los encantamientos matadioses."
     ]
   },
   "giantsseal": {
@@ -3767,9 +3765,7 @@
       }
     ],
     "effects": [
-      {
-        "description": "Potencia un 20 % los encantamientos de la llama de los gigantes."
-      }
+      "Potencia un 20 % los encantamientos de la llama de los gigantes."
     ]
   },
   "gravelstoneseal": {
@@ -3786,9 +3782,7 @@
       }
     ],
     "effects": [
-      {
-        "description": "Potencia un 15 % los encantamientos del culto draconiano."
-      }
+      "Potencia un 15 % los encantamientos del culto draconiano."
     ]
   },
   "erdtreeseal": {
