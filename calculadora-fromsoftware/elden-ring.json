@@ -2298,10 +2298,10 @@
     ],
     "effects": []
   },
-  "sttrinatorch": {
+  "sttrinastorch": {
     "weight": 3,
     "upgrade": {
-      "system": "Piedras de forja"
+      "system": "Umbrapiedras de forja"
     },
     "canChangeAffinity": false,
     "protection": {},
