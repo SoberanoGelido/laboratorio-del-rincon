@@ -96,6 +96,9 @@
       },
       "albinauricstaff": {
         "type": "sorcery"
+      },
+      "cariansorcerysword": {
+        "type": "sorcery"
       }
     }
   }
