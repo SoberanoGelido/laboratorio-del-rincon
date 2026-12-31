@@ -3242,5 +3242,146 @@
     "effects": [
       "Sus proyectiles infligen daño mágico adicional y persiguen a los objetivos fijados."
     ]
+  },
+  "soldierscrossbow": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "lightcrossbow": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "heavycrossbow": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "arbalest": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "crepusblackkeycrossbow": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": [
+      "Tiene un alcance de 47, superior a los 42 habituales de las ballestas."
+    ]
+  },
+  "pulleycrossbow": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": [
+      "Dispara tres saetas en rápida sucesión con un solo disparo."
+    ]
+  },
+  "fullmooncrossbow": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "repeatingcrossbow": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Fuego repetitivo",
+        "description": "Prepara el mecanismo de disparo rápido de la ballesta. Una vez en posición, acciona la manivela para disparar saetas en rápida sucesión."
+      }
+    ],
+    "effects": []
+  },
+  "spreadcrossbow": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": [
+      "Dispara diez saetas en forma de abanico; un mismo objetivo puede recibir hasta tres impactos."
+    ]
   }
 }
