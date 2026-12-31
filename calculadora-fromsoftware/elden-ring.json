@@ -1816,21 +1816,6 @@
     ],
     "effects": []
   },
-  "devourerscepter": {
-    "weight": 11.5,
-    "upgrade": {
-      "system": "Umbrapiedras de forja"
-    },
-    "canChangeAffinity": false,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Devorador de mundos",
-        "description": "Carga el arma con magia y golpea el suelo para absorber los PS de los enemigos cercanos."
-      }
-    ],
-    "effects": []
-  },
   "celebrantsskull": {
     "weight": 8.5,
     "upgrade": {
@@ -2051,5 +2036,20 @@
     "effects": [
       "Permite lanzar el martillo con los ataques fuertes y los ataques fuertes en carrera."
     ]
+  },
+  "devourersscepter": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Devorador de mundos",
+        "description": "Carga el arma con magia y golpea el suelo para absorber los PS de los enemigos cercanos."
+      }
+    ],
+    "effects": []
   }
 }
