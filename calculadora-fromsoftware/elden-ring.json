@@ -3195,5 +3195,52 @@
       }
     ],
     "effects": []
+  },
+  "handballista": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "jarcannon": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "rabbathscannon": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": [
+      "Sus proyectiles infligen daño mágico adicional y persiguen a los objetivos fijados."
+    ]
   }
 }
