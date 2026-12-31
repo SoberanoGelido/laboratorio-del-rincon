@@ -3852,5 +3852,73 @@
       "Potencia un 20 % los encantamientos de la llama frenética.",
       "Acumula 55 puntos de locura al golpear físicamente."
     ]
+  },
+  "goldenorderseal": {
+    "weight": 0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este sello no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 10 % los encantamientos fundamentalistas de la Orden Áurea."
+    ]
+  },
+  "dryleafseal": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este sello no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 15 % los encantamientos basados en anillos de luz."
+    ]
+  },
+  "fireknightsseal": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este sello no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 15 % los encantamientos de la llama de Mesmer."
+    ]
+  },
+  "spiraltreeseal": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este sello no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Potencia un 20 % los encantamientos espirales."
+    ]
   }
 }
