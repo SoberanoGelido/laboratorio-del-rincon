@@ -7380,7 +7380,9 @@
         "description": "Ejecuta una poderosa estocada acompañada de una ráfaga de viento. Su poder aumenta considerablemente contra la Serpiente devoradioses."
       }
     ],
-    "effects": []
+    "effects": [
+      "Durante el combate contra la Serpiente devoradioses y Rykard, todos sus ataques generan una corriente de aire que prolonga notablemente su alcance y añade daño a distancia. Este efecto también se aplica a los ataques normales, no solo a su habilidad especial."
+    ]
   },
   "siluriastree": {
     "weight": 10,
@@ -7456,7 +7458,8 @@
       }
     ],
     "effects": [
-      "Los ataques fuertes lanzan la lanza como un proyectil, incluso mientras corres o montas a caballo."
+      "Los ataques fuertes lanzan la lanza como un proyectil, incluso mientras corres o montas a caballo.",
+      "Al cargar por completo el ataque fuerte arrojadizo, la lanza provoca una explosión de fuego al impactar y deja llamas en el suelo durante unos instantes."
     ]
   },
   "messmersoldiersspear": {
