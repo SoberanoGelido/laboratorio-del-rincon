@@ -158,7 +158,15 @@
           "goldenorderflail": "Mayal de la Orden Dorada",
           "ritualthrustingshield": "Escudo de estocada ritual",
           "silvergroovedshield": "Escudo estriado de plata",
-          "crepussblackkeycrossbow": "Ballesta negra de Crepus"
+          "crepussblackkeycrossbow": "Ballesta negra de Crepus",
+          "riftshield": "Escudo de la grieta",
+          "ironroundshield": "Escudo redondo de hierro",
+          "gildedironshield": "Escudo de hierro dorado",
+          "icecrestshield": "Escudo con blasón de hielo",
+          "smolderingshield": "Escudo ardiente",
+          "spiralhornshield": "Escudo de cuerno espiral",
+          "coilshield": "Escudo de víbora",
+          "shieldoftheguilty": "Escudo del culpable"
         },
         "ids": {
           "13030000": "Estrellas del bastardo"
