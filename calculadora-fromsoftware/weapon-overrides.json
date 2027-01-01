@@ -6,7 +6,8 @@
         "affinityGender": "feminine"
       },
       "heftyscimitar": {
-        "contentId": "tarnished-pack"
+        "contentId": "tarnished-pack",
+        "affinityGender": "feminine"
       },
       "leontielsgreatsword": {
         "contentId": "tarnished-pack"
@@ -25,6 +26,123 @@
       },
       "silvergroovedshield": {
         "contentId": "tarnished-pack"
+      },
+      "bastardsword": {
+        "affinityGender": "feminine"
+      },
+      "flamberge": {
+        "affinityGender": "feminine"
+      },
+      "claymore": {
+        "affinityGender": "feminine"
+      },
+      "trollsgoldensword": {
+        "affinityGender": "feminine"
+      },
+      "estoc": {
+        "affinityGender": "feminine"
+      },
+      "cleanrotknightssword": {
+        "affinityGender": "feminine"
+      },
+      "noblesestoc": {
+        "affinityGender": "feminine"
+      },
+      "godskinstitcher": {
+        "affinityGender": "feminine"
+      },
+      "swordlance": {
+        "affinityGender": "feminine"
+      },
+      "dismounter": {
+        "affinityGender": "feminine"
+      },
+      "monksflameblade": {
+        "affinityGender": "feminine"
+      },
+      "mace": {
+        "affinityGender": "feminine"
+      },
+      "monksflamemace": {
+        "affinityGender": "feminine"
+      },
+      "greatmace": {
+        "affinityGender": "feminine"
+      },
+      "pickaxe": {
+        "affinityGender": "feminine"
+      },
+      "greataxe": {
+        "affinityGender": "feminine"
+      },
+      "crescentmoonaxe": {
+        "affinityGender": "feminine"
+      },
+      "longhaftaxe": {
+        "affinityGender": "feminine"
+      },
+      "rustedanchor": {
+        "affinityGender": "feminine"
+      },
+      "executionersgreataxe": {
+        "affinityGender": "feminine"
+      },
+      "gargoylesgreataxe": {
+        "affinityGender": "feminine"
+      },
+      "duelistgreataxe": {
+        "affinityGender": "feminine"
+      },
+      "golemshalberd": {
+        "affinityGender": "feminine"
+      },
+      "rottengreataxe": {
+        "affinityGender": "feminine"
+      },
+      "ironball": {
+        "affinityGender": "feminine"
+      },
+      "greatknife": {
+        "affinityGender": "masculine"
+      },
+      "falchion": {
+        "affinityGender": "masculine"
+      },
+      "shotel": {
+        "affinityGender": "masculine"
+      },
+      "shamshir": {
+        "affinityGender": "masculine"
+      },
+      "grossmesser": {
+        "affinityGender": "masculine"
+      },
+      "godskinpeeler": {
+        "affinityGender": "masculine"
+      },
+      "forkedhatchet": {
+        "affinityGender": "masculine"
+      },
+      "ironcleaver": {
+        "affinityGender": "masculine"
+      },
+      "celebrantscleaver": {
+        "affinityGender": "masculine"
+      },
+      "claymansharpoon": {
+        "affinityGender": "masculine"
+      },
+      "celebrantsribrake": {
+        "affinityGender": "masculine"
+      },
+      "vulgarmilitiashotel": {
+        "affinityGender": "masculine"
+      },
+      "venomousfang": {
+        "affinityGender": "masculine"
+      },
+      "smithscriptcirque": {
+        "affinityGender": "masculine"
       }
     }
   }
