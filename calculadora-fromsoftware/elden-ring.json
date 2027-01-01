@@ -6074,7 +6074,9 @@
         "description": "Imbuye la espada con una esencia soporífera y libera una bruma morada que se extiende por una amplia zona frontal e induce el sueño eterno."
       }
     ],
-    "effects": []
+    "effects": [
+      "Inflige sueño eterno en lugar de sueño normal."
+    ]
   },
   "stonesheathedsword": {
     "weight": 3.5,
