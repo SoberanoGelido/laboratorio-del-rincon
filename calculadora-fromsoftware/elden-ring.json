@@ -5099,5 +5099,418 @@
     "effects": [
       "Aumenta la concentración en 40 puntos."
     ]
+  },
+  "dragontowershield": {
+    "weight": 16.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "distinguishedgreatshield": {
+    "weight": 16,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "cruciblehornshield": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "dragonclawshield": {
+    "weight": 13.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones antiguos."
+    ]
+  },
+  "briargreatshield": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "erdtreegreatshield": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Represalia dorada",
+        "description": "Adopta una postura defensiva y devuelve los proyectiles mágicos con una potente descarga sagrada."
+      }
+    ],
+    "effects": []
+  },
+  "goldenbeastcrestshield": {
+    "weight": 10.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "jellyfishshield": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Furia contagiosa",
+        "description": "Despierta la furia de la medusa y deja que te invada para aumentar un 12,5 % el poder de ataque durante 30 segundos."
+      }
+    ],
+    "effects": []
+  },
+  "fingerprintstoneshield": {
+    "weight": 29,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "iconshield": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Restaura 3 PS por segundo mientras está equipado."
+    ]
+  },
+  "oneeyedshield": {
+    "weight": 20.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Escupir llamas",
+        "description": "Prepara el mecanismo del escudo y dispara una bola de fuego que explota al impactar."
+      }
+    ],
+    "effects": []
+  },
+  "visageshield": {
+    "weight": 24,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lenguas de fuego",
+        "description": "Desata varias llamaradas desde la boca del escudo mientras mantienes la guardia. Puede prolongarse para continuar el ataque."
+      }
+    ],
+    "effects": []
+  },
+  "spikedpalisadeshield": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "manortowershield": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "crossedtreetowershield": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "invertedhawktowershield": {
+    "weight": 15.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "antsskullplate": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": [
+      "Aumenta la inmunidad en 60 puntos."
+    ]
+  },
+  "redmanegreatshield": {
+    "weight": 14,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "eclipsecrestgreatshield": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Aumenta la inmunidad, la robustez y la concentración en 50 puntos."
+    ]
+  },
+  "cuckoogreatshield": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "goldengreatshield": {
+    "weight": 17,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "gildedgreatshield": {
+    "weight": 16.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "haligtreecrestgreatshield": {
+    "weight": 17,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "woodengreatshield": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "lordswornsshield": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "blacksteelgreatshield": {
+    "weight": 18,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": []
+  },
+  "verdigrisgreatshield": {
+    "weight": 28,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga de Moore",
+        "description": "Adopta una posición defensiva con ambas manos y carga hacia delante mientras mantiene la guardia. Termina con un empujón que repele a los enemigos cercanos; puede prolongarse manteniendo la habilidad."
+      }
+    ],
+    "effects": []
   }
 }
