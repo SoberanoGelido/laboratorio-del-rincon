@@ -6961,5 +6961,89 @@
       }
     ],
     "effects": []
+  },
+  "hookclaws": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Quiebro",
+        "description": "Realiza una maniobra rápida para rodear los objetivos marcados."
+      }
+    ],
+    "effects": []
+  },
+  "venomousfang": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Quiebro",
+        "description": "Realiza una maniobra rápida para rodear los objetivos marcados."
+      }
+    ],
+    "effects": [
+      "Inflige veneno mortal en lugar de veneno normal."
+    ]
+  },
+  "bloodhoundclaws": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso del sabueso",
+        "description": "Te vuelve temporalmente invisible al esquivar a gran velocidad. El movimiento es más rápido y llega más lejos que un quiebro normal."
+      }
+    ],
+    "effects": [
+      "Sus ataques atraviesan parcialmente la guardia de los enemigos que se protegen con escudos."
+    ]
+  },
+  "raptortalons": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Quiebro",
+        "description": "Realiza una maniobra rápida para rodear los objetivos marcados."
+      }
+    ],
+    "effects": [
+      "Sus ataques en salto infligen aproximadamente un 10 % más de daño que los de otras garras."
+    ]
+  },
+  "clawsofnight": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lanzamiento disperso",
+        "description": "Usa artes de herrería para conjurar varias copias del arma en ambas manos y lanzarlas todas a la vez. Pulsa de nuevo para volver a lanzar."
+      }
+    ],
+    "effects": [
+      "Los ataques fuertes lanzan las tres garras como proyectiles.",
+      "Sus ataques no pueden bloquearse por completo con escudos."
+    ]
   }
 }
