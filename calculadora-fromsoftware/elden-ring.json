@@ -6946,5 +6946,20 @@
     "effects": [
       "Los ataques fuertes lanzan el puño hacia delante como un proyectil."
     ]
+  },
+  "unarmed": {
+    "weight": 0,
+    "upgrade": {
+      "system": "No se puede mejorar"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "No tiene una habilidad propia."
+      }
+    ],
+    "effects": []
   }
 }
