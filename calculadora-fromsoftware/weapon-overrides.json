@@ -40,7 +40,7 @@
         "affinityGender": "feminine"
       },
       "estoc": {
-        "affinityGender": "feminine"
+        "affinityGender": "masculine"
       },
       "cleanrotknightssword": {
         "affinityGender": "feminine"
@@ -146,6 +146,30 @@
       },
       "queelignsgreatsword": {
         "affinityGender": "masculine"
+      },
+      "rapier": {
+        "affinityGender": "feminine"
+      },
+      "rogiersrapier": {
+        "affinityGender": "masculine"
+      },
+      "antspurrapier": {
+        "affinityGender": "masculine"
+      },
+      "frozenneedle": {
+        "affinityGender": "feminine"
+      },
+      "cariansorcerysword": {
+        "affinityGender": "feminine"
+      },
+      "bloodyhelice": {
+        "affinityGender": "feminine"
+      },
+      "greatepee": {
+        "affinityGender": "feminine"
+      },
+      "dragonkingscragblade": {
+        "affinityGender": "feminine"
       }
     }
   }
