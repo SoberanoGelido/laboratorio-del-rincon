@@ -4391,5 +4391,80 @@
       }
     ],
     "effects": []
+  },
+  "redcrestheatershield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Elusión",
+        "description": "Realiza una maniobra evasiva con el escudo."
+      }
+    ],
+    "effects": []
+  },
+  "invertedhawkheatershield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Elusión",
+        "description": "Realiza una maniobra evasiva con el escudo."
+      }
+    ],
+    "effects": []
+  },
+  "albinauricshield": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Elusión",
+        "description": "Realiza una maniobra evasiva con el escudo."
+      }
+    ],
+    "effects": []
+  },
+  "carianknightsshield": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "banishedknightsshield": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
   }
 }
