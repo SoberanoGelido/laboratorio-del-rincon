@@ -4754,8 +4754,8 @@
     ],
     "effects": []
   },
-  "messmersoldiersshield": {
-    "weight": 5,
+  "silvergroovedshield": {
+    "weight": 3,
     "upgrade": {
       "system": "Piedras de forja"
     },
@@ -4769,8 +4769,8 @@
     ],
     "effects": []
   },
-  "silvergroovedshield": {
-    "weight": 3,
+  "messmersoldiershield": {
+    "weight": 5,
     "upgrade": {
       "system": "Piedras de forja"
     },
