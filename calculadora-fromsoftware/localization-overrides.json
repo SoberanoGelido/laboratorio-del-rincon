@@ -158,7 +158,19 @@
           "goldenorderflail": "Mayal de la Orden Dorada",
           "ritualthrustingshield": "Escudo de estocada ritual",
           "silvergroovedshield": "Escudo estriado de plata",
-          "crepussblackkeycrossbow": "Ballesta negra de Crepus"
+          "crepussblackkeycrossbow": "Ballesta negra de Crepus",
+          "heavymessmersoldiersshield": "Escudo de soldado de Messmer pesado",
+          "keenmessmersoldiersshield": "Escudo de soldado de Messmer afilado",
+          "qualitymessmersoldiersshield": "Escudo de soldado de Messmer de calidad",
+          "firemessmersoldiersshield": "Escudo de soldado de Messmer ígneo",
+          "flameartmessmersoldiersshield": "Escudo de soldado de Messmer de arte ígneo",
+          "lightningmessmersoldiersshield": "Escudo de soldado de Messmer de rayo",
+          "sacredmessmersoldiersshield": "Escudo de soldado de Messmer sagrado",
+          "magicmessmersoldiersshield": "Escudo de soldado de Messmer mágico",
+          "coldmessmersoldiersshield": "Escudo de soldado de Messmer frío",
+          "poisonmessmersoldiersshield": "Escudo de soldado de Messmer de veneno",
+          "bloodmessmersoldiersshield": "Escudo de soldado de Messmer de sangre",
+          "occultmessmersoldiersshield": "Escudo de soldado de Messmer oculto"
         },
         "ids": {
           "13030000": "Estrellas del bastardo"
