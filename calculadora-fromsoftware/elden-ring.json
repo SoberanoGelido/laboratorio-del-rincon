@@ -4541,5 +4541,82 @@
       }
     ],
     "effects": []
+  },
+  "twinbirdkiteshield": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Aumenta un 5 % el daño infligido y un 10 % la defensa cuando los PS están al 20 % o menos."
+    ]
+  },
+  "scorpionkiteshield": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía el ataque de un enemigo en el momento justo para dejarlo desequilibrado y abrir la posibilidad de asestar un golpe crítico."
+      }
+    ],
+    "effects": []
+  },
+  "brassshield": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "sunrealmshield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía el ataque de un enemigo en el momento justo para dejarlo desequilibrado y abrir la posibilidad de asestar un golpe crítico."
+      }
+    ],
+    "effects": []
+  },
+  "horsecrestwoodenshield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
   }
 }
