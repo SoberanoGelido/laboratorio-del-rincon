@@ -4783,5 +4783,20 @@
       }
     ],
     "effects": []
+  },
+  "goldenlionshield": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Arremetida rugiente",
+        "description": "Emite un rugido como el de un león dorado y golpea con el escudo desde una posición defensiva. Repele y desequilibra a los enemigos en un amplio radio."
+      }
+    ],
+    "effects": []
   }
 }
