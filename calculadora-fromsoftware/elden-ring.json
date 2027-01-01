@@ -6397,5 +6397,225 @@
     "effects": [
       "Con las afinidades Frío, Veneno y Sangrienta, acumula estados alterados a un ritmo comparable al de las grandes hachas."
     ]
+  },
+  "putrescencecleaver": {
+    "weight": 13.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Guillotina giratoria",
+        "description": "Sujeta la hoja por ambos extremos y desata un potente tajo descendente. Puedes repetir el movimiento mientras tengas resistencia; los ataques potentes ejecutan un salto seguido de un ataque giratorio."
+      }
+    ],
+    "effects": []
+  },
+  "greataxe": {
+    "weight": 13,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Suelta un rugido bestial que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en un combo salvaje."
+      }
+    ],
+    "effects": []
+  },
+  "greatomenkillercleaver": {
+    "weight": 11,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el arma repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": []
+  },
+  "crescentmoonaxe": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
+      }
+    ],
+    "effects": []
+  },
+  "axeofgodrick": {
+    "weight": 11,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "¡Te ordeno que te arrodilles!",
+        "description": "Golpea repetidamente el suelo con el hacha para liberar dos ondas de choque. Puedes volver a activar la habilidad para desatar una tercera onda."
+      }
+    ],
+    "effects": []
+  },
+  "longhaftaxe": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
+      }
+    ],
+    "effects": [
+      "Sus ataques a dos manos cuentan con un 19 % más de hiperarmadura que los de otras grandes hachas."
+    ]
+  },
+  "rustedanchor": {
+    "weight": 12.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Suelta un rugido bestial que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en un combo salvaje."
+      }
+    ],
+    "effects": [
+      "Inflige daño de perforación en lugar de daño estándar."
+    ]
+  },
+  "executionersgreataxe": {
+    "weight": 15,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
+      }
+    ],
+    "effects": []
+  },
+  "wingedgreathorn": {
+    "weight": 11,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sofocaalmas",
+        "description": "Alza las alas del cuerno para invocar una miasma que reduce temporalmente la defensa de los enemigos que alcanza."
+      }
+    ],
+    "effects": [
+      "Su habilidad reduce un 15 % la negación de daño de los enemigos afectados."
+    ]
+  },
+  "butcheringknife": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Suelta un rugido bestial que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en un combo salvaje."
+      }
+    ],
+    "effects": [
+      "Restaura un 1 % de los PS máximos cada vez que golpea a un enemigo."
+    ]
+  },
+  "gargoylesgreataxe": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
+      }
+    ],
+    "effects": []
+  },
+  "gargoylesblackaxe": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
+      }
+    ],
+    "effects": []
+  },
+  "deathknightslonghaftaxe": {
+    "weight": 11.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rayo titilante: Hacha de mango largo",
+        "description": "Desde una postura baja, transforma el cuerpo en un relámpago y carga rápidamente en línea recta. Los ataques fuertes ejecutan un tajo en salto imbuido de rayo."
+      }
+    ],
+    "effects": []
+  },
+  "bonnybutcheringknife": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Afilado de hoja",
+        "description": "Afila la hoja para aumentar la cantidad de PS recuperados al golpear."
+      }
+    ],
+    "effects": [
+      "Restaura un 1 % de los PS máximos cada vez que golpea a un enemigo. Su habilidad aumenta la cantidad de PS recuperados."
+    ]
   }
 }
