@@ -4648,5 +4648,140 @@
       }
     ],
     "effects": []
+  },
+  "marredwoodenshield": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "candletreewoodenshield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía el ataque de un enemigo en el momento justo para dejarlo desequilibrado y abrir la posibilidad de asestar un golpe crítico."
+      }
+    ],
+    "effects": []
+  },
+  "silvermirrorshield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "roundshield": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía el ataque de un enemigo en el momento justo para dejarlo desequilibrado y abrir la posibilidad de asestar un golpe crítico."
+      }
+    ],
+    "effects": []
+  },
+  "beastmansjarshield": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "wolfcrestshield": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "serpentcrestshield": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "messmersoldiersshield": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "silvergroovedshield": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
   }
 }
