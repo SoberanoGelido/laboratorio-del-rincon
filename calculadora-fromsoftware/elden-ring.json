@@ -7336,5 +7336,157 @@
       }
     ],
     "effects": []
+  },
+  "lance": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga al frente",
+        "description": "Avanza con el arma por delante para embestir a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "mohgwynssacredspear": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ritual de sangre",
+        "description": "Alza la lanza para invocar una explosión de llamas sangrientas a su alrededor. Puede repetirse varias veces para prolongar el ritual."
+      }
+    ],
+    "effects": []
+  },
+  "serpenthunter": {
+    "weight": 12,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Caza de la gran serpiente",
+        "description": "Ejecuta una poderosa estocada acompañada de una ráfaga de viento. Su poder aumenta considerablemente contra la Serpiente devoradioses."
+      }
+    ],
+    "effects": []
+  },
+  "siluriastree": {
+    "weight": 10,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lamento de Siluria",
+        "description": "Hace girar la lanza para concentrar energía y la libera en una potente descarga hacia delante."
+      }
+    ],
+    "effects": []
+  },
+  "treespear": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Orden sagrada",
+        "description": "Imbuye el arma con poder sagrado y aumenta temporalmente el daño que inflige a los no muertos."
+      }
+    ],
+    "effects": []
+  },
+  "vykeswarspear": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estocada de llama frenética",
+        "description": "Salta hacia delante y clava la lanza en el suelo para provocar una explosión de llamas frenéticas."
+      }
+    ],
+    "effects": []
+  },
+  "bloodfiendssacredspear": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sangre bendita de sanguinemigo",
+        "description": "Alza la lanza sagrada y la clava en el cuerpo de la Madre de la Verdad para provocar una explosión de llamas sangrientas. Puede repetirse para encadenar varios ataques."
+      }
+    ],
+    "effects": []
+  },
+  "spearoftheimpaler": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Asalto de Messmer",
+        "description": "Ejecuta una sucesión de ataques con la lanza envuelta en llamas de Messmer y termina clavándola en el suelo para hacer brotar lanzas ígneas a su alrededor."
+      }
+    ],
+    "effects": [
+      "Los ataques fuertes lanzan la lanza como un proyectil, incluso mientras corres o montas a caballo."
+    ]
+  },
+  "messmersoldiersspear": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "barbedstaffspear": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Inquisición de Jori",
+        "description": "Invoca una serie de proyectiles sagrados que persiguen a los enemigos."
+      }
+    ],
+    "effects": []
   }
 }
