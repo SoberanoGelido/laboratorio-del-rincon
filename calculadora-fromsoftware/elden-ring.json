@@ -6724,5 +6724,227 @@
       }
     ],
     "effects": []
+  },
+  "caestus": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "spikedcaestus": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "grafteddragon": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "¡Sed testigos!",
+        "description": "Devuelve un atisbo de vida a la cabeza de un dragón y lánzala hacia las alturas para que cubra de llamas la zona que tienes frente a ti."
+      }
+    ],
+    "effects": [
+      "Inflige un 10 % más de daño a los dragones y un 5 % más a los dragones ancestrales."
+    ]
+  },
+  "ironball": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido jactancioso",
+        "description": "Lanza un rugido que aumenta la potencia de ataque, la defensa y la velocidad de recuperación de resistencia."
+      }
+    ],
+    "effects": []
+  },
+  "starfist": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": []
+  },
+  "katar": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "clingingbone": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Puño robavida",
+        "description": "Ejecuta un puñetazo lento y controlado con un puño impregnado de energía que deja inconscientes a los enemigos y les roba PS. Solo es efectivo contra enemigos con forma humana."
+      }
+    ],
+    "effects": []
+  },
+  "veteransprosthesis": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada tormentosa",
+        "description": "Clava la cuchilla de la pierna protésica en el suelo para crear una fuerte tormenta. A continuación, puedes ejecutar un ataque de salto imbuido del poder del rayo."
+      }
+    ],
+    "effects": []
+  },
+  "cipherpata": {
+    "weight": 0,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja imbloqueable",
+        "description": "Imbuye la hoja cifrada de luz para alargarla y luego golpea con un repentino movimiento de barrido. Este ataque no puede bloquearse."
+      }
+    ],
+    "effects": [
+      "Sus ataques normales no pueden ser bloqueados por escudos."
+    ]
+  },
+  "thiolliershiddenneedle": {
+    "weight": 0.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sueño eterno",
+        "description": "Atraviesa al enemigo con una aguja recubierta de veneno que infunde sueño eterno. Si el siguiente golpe alcanza a un enemigo que ya está dormido o sufre sueño eterno, inflige un daño considerable."
+      }
+    ],
+    "effects": [
+      "Inflige sueño eterno en lugar de sueño normal."
+    ]
+  },
+  "pata": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "poisonedhand": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe de lanza ponzoñosa",
+        "description": "Confiere a la mano la forma de una lanza antes de asestar una estocada que penetra en el cuerpo del enemigo y le inflige una gran dosis de veneno mortal."
+      }
+    ],
+    "effects": [
+      "Aumenta un 7,5 % su potencia de ataque durante 30 segundos cuando se inflige veneno o putrefacción escarlata en las inmediaciones mientras está equipada en una mano activa."
+    ]
+  },
+  "maddinghand": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe de lanza enloquecedora",
+        "description": "Confiere a la mano la forma de una lanza antes de asestar una estocada que penetra en el cuerpo del enemigo y le inflige una gran dosis de locura."
+      }
+    ],
+    "effects": [
+      "Aumenta un 7,5 % su potencia de ataque durante 30 segundos cuando se inflige locura en las inmediaciones mientras está equipada en una mano activa."
+    ]
+  },
+  "golemfist": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Indómito",
+        "description": "Adopta una postura firme que aumenta temporalmente el aplomo y reduce el daño recibido."
+      }
+    ],
+    "effects": [
+      "Los ataques fuertes lanzan el puño hacia delante como un proyectil."
+    ]
   }
 }
