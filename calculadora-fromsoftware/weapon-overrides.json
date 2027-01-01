@@ -2,7 +2,8 @@
   "elden-ring": {
     "weapons": {
       "idussword": {
-        "contentId": "tarnished-pack"
+        "contentId": "tarnished-pack",
+        "affinityGender": "feminine"
       },
       "heftyscimitar": {
         "contentId": "tarnished-pack"
@@ -24,6 +25,15 @@
       },
       "silvergroovedshield": {
         "contentId": "tarnished-pack"
+      },
+      "ledassword": {
+        "affinityGender": "feminine"
+      },
+      "rellanastwinblades": {
+        "affinityGender": "feminine"
+      },
+      "milady": {
+        "affinityGender": "feminine"
       }
     }
   }
