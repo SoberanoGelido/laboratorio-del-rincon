@@ -174,5 +174,10 @@
         }
       }
     }
-  }
+  },
+  "hookclaws": "Garras punzantes",
+  "venomousfang": "Colmillo ponzoñoso",
+  "bloodhoundclaws": "Garras de sabueso",
+  "raptortalons": "Garras rapaces",
+  "clawsofnight": "Garras de la noche"
 }
