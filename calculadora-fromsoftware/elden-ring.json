@@ -4875,5 +4875,82 @@
       }
     ],
     "effects": []
+  },
+  "pilloryshield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Aumenta la vitalidad en 50 puntos."
+    ]
+  },
+  "redthornroundshield": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Realiza una parada para desviar el ataque enemigo y romper su postura."
+      }
+    ],
+    "effects": []
+  },
+  "scripturewoodenshield": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Realiza una parada para desviar el ataque enemigo y romper su postura."
+      }
+    ],
+    "effects": []
+  },
+  "rivetedwoodenshield": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Realiza una parada para desviar el ataque enemigo y romper su postura."
+      }
+    ],
+    "effects": []
+  },
+  "bluewhitewoodenshield": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
   }
 }
