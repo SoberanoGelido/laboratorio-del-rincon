@@ -7045,5 +7045,298 @@
       "Los ataques fuertes lanzan las tres garras como proyectiles.",
       "Sus ataques no pueden bloquearse por completo con escudos."
     ]
+  },
+  "shortspear": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "spear": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "crystalspear": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "claymansharpoon": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "cleanrotspear": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Falange sagrada",
+        "description": "Invoca una formación de lanzas espectrales sagradas que se lanzan contra los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "partisan": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "celebrantsribrake": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Emite un rugido que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en una cadena de golpes."
+      }
+    ],
+    "effects": [
+      "Otorga 10 runas cada vez que golpea a un enemigo."
+    ]
+  },
+  "pike": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga al frente",
+        "description": "Se lanza hacia delante con el arma por delante, arrollando a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "torchpole": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga al frente",
+        "description": "Se lanza hacia delante con el arma por delante, arrollando a los enemigos."
+      }
+    ],
+    "effects": [
+      "Inflige daño de fuego con sus ataques."
+    ]
+  },
+  "boltofgransax": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lanza relámpago ancestral",
+        "description": "Imbuye el arma con el poder del dragón ancestral y la arroja como una lanza de relámpago. Puede cargarse para aumentar su potencia."
+      }
+    ],
+    "effects": []
+  },
+  "crossnaginata": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "deathritualspear": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Ritual de invocación de lanzas",
+        "description": "Alza la lanza para invocar una lluvia de lanzas espectrales que caen sobre los enemigos cercanos."
+      }
+    ],
+    "effects": []
+  },
+  "inquisitorsgirandole": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga al frente",
+        "description": "Se lanza hacia delante con el arma por delante, arrollando a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "spikedspear": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "ironspear": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga al frente",
+        "description": "Se lanza hacia delante con el arma por delante, arrollando a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "rottencrystalspear": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Carga al frente",
+        "description": "Se lanza hacia delante con el arma por delante, arrollando a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "smithscriptspear": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": [
+      "Los ataques fuertes lanzan la lanza como un proyectil."
+    ]
+  },
+  "swiftspear": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": [
+      "Permite ejecutar ataques consecutivos con mayor rapidez que otras lanzas."
+    ]
+  },
+  "bloodfiendsfork": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Rugido bárbaro",
+        "description": "Emite un rugido que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en una cadena de golpes."
+      }
+    ],
+    "effects": []
   }
 }
