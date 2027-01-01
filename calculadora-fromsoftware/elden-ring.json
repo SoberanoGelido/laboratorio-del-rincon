@@ -4952,5 +4952,152 @@
       }
     ],
     "effects": []
+  },
+  "riftshield": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía un ataque cuerpo a cuerpo en el momento preciso y rompe la postura del enemigo."
+      }
+    ],
+    "effects": [
+      "Aumenta la concentración en 40 puntos."
+    ]
+  },
+  "ironroundshield": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "gildedironshield": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía un ataque cuerpo a cuerpo en el momento preciso y rompe la postura del enemigo."
+      }
+    ],
+    "effects": []
+  },
+  "icecrestshield": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": [
+      "Aumenta la robustez en 40 puntos."
+    ]
+  },
+  "smolderingshield": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": [
+      "Aumenta la robustez en 30 puntos."
+    ]
+  },
+  "spiralhornshield": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Desvía un ataque cuerpo a cuerpo en el momento preciso y rompe la postura del enemigo."
+      }
+    ],
+    "effects": [
+      "Aumenta la inmunidad, la robustez y la concentración en 50 puntos."
+    ]
+  },
+  "coilshield": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Mordisco de víbora",
+        "description": "Agita el escudo para dar vida momentáneamente a la serpiente de bronce, que se estira y muerde a los enemigos."
+      }
+    ],
+    "effects": [
+      "Aumenta la inmunidad en 40 puntos."
+    ]
+  },
+  "smithscriptshield": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lanzamiento de disco",
+        "description": "Lanza el escudo como un disco mediante las artes herréricas. Tras lanzarlo, permanece en el aire un instante antes de girar verticalmente y perseguir al objetivo."
+      }
+    ],
+    "effects": []
+  },
+  "shieldoftheguilty": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe con escudo",
+        "description": "Adopta una posición defensiva con el escudo y embiste al enemigo con fuerza, protegiéndote de los ataques frontales."
+      }
+    ],
+    "effects": [
+      "Aumenta la concentración en 40 puntos."
+    ]
   }
 }
