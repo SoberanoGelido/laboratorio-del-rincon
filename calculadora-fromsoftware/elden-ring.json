@@ -5512,5 +5512,170 @@
       }
     ],
     "effects": []
+  },
+  "smithscriptdagger": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Lanzamiento penetrante",
+        "description": "Lanza el arma con un potente giro para perforar a los enemigos. Puede alcanzar una mayor distancia y atravesar a varios objetivos."
+      }
+    ],
+    "effects": []
+  },
+  "backhandblade": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Punto ciego",
+        "description": "Se abalanza sobre el enemigo para aprovechar su punto ciego y acuchillarlo por un costado. La dirección de la entrada determina el lado del ataque, que puede atravesar la guardia."
+      }
+    ],
+    "effects": []
+  },
+  "smithscriptcirque": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Punto ciego",
+        "description": "Se abalanza sobre el enemigo para aprovechar su punto ciego y acuchillarlo por un costado. La dirección de la entrada determina el lado del ataque, que puede atravesar la guardia."
+      }
+    ],
+    "effects": []
+  },
+  "cursebladescirque": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza mortal",
+        "description": "Ejecuta una danza giratoria y agresiva que desgarra a los enemigos con las hojas circulares. Una nueva activación permite rematar con una potente patada."
+      }
+    ],
+    "effects": []
+  },
+  "reversebladedsword": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Punto ciego",
+        "description": "Se abalanza sobre el enemigo para aprovechar su punto ciego y acuchillarlo por un costado. La dirección de la entrada determina el lado del ataque, que puede atravesar la guardia."
+      }
+    ],
+    "effects": []
+  },
+  "milady": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estocada empaladora",
+        "description": "Adopta una posición baja y ejecuta una potente estocada que atraviesa la guardia del enemigo."
+      }
+    ],
+    "effects": []
+  },
+  "ledassword": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Perforador de agujas",
+        "description": "Habilidad de la Caballera de la Aguja Leda. Genera diez agujas doradas que perforan al objetivo a la vez y eliminan todos sus estados alterados y efectos especiales."
+      }
+    ],
+    "effects": []
+  },
+  "rellanastwinblades": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Postura de luna y fuego",
+        "description": "Adopta una postura preparada e imbuye las espadas de magia. El ataque normal libera ondas de luz de piedra refulgente; el ataque fuerte ejecuta un giro que extiende llamas. Las ondas pueden repetirse dos veces."
+      }
+    ],
+    "effects": []
+  },
+  "idussword": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Estocada empaladora",
+        "description": "Adopta una posición baja y ejecuta una potente estocada que atraviesa la guardia del enemigo."
+      }
+    ],
+    "effects": []
+  },
+  "beastclaw": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Garras salvajes",
+        "description": "Se abalanza como una bestia y desgarra al enemigo con las garras izquierda y derecha."
+      }
+    ],
+    "effects": []
+  },
+  "redbearsclaw": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Caza del Oso Rojo",
+        "description": "Despedaza a su presa con un amplio zarpazo. El ataque crea un vacío que inflige daño continuo; puede repetirse hasta dos veces."
+      }
+    ],
+    "effects": []
   }
 }
