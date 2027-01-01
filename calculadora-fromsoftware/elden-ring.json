@@ -6617,5 +6617,112 @@
     "effects": [
       "Restaura un 1 % de los PS máximos cada vez que golpea a un enemigo. Su habilidad aumenta la cantidad de PS recuperados."
     ]
+  },
+  "whip": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "thornedwhip": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "magmawhipcandlestick": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Mar de magma",
+        "description": "Azota con un látigo fundido en lo alto para cubrir temporalmente el área a tu alrededor con un mar de magma. Mantén pulsado para seguir azotando con el látigo de lava."
+      }
+    ],
+    "effects": []
+  },
+  "hoslowspetalwhip": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": []
+  },
+  "giantsredbraid": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza de llamas",
+        "description": "Imbuye la trenza roja con la llama de los gigantes y azota en un amplio arco con una serie de movimientos ágiles y continuos."
+      }
+    ],
+    "effects": []
+  },
+  "urumi": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Levanta bien la pierna para propinar una patada al enemigo. Resulta eficaz contra enemigos en guardia y puede romper su posición."
+      }
+    ],
+    "effects": [
+      "Inflige daño cortante en lugar de daño de golpe."
+    ]
+  },
+  "toothwhip": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpe doloroso",
+        "description": "Propina un latigazo concebido para maximizar el dolor. Reduce temporalmente la velocidad a la que se recupera la resistencia del objetivo, durante 30 segundos."
+      }
+    ],
+    "effects": []
   }
 }
