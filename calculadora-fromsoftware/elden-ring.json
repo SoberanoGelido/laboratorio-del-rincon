@@ -4798,5 +4798,82 @@
       }
     ],
     "effects": []
+  },
+  "shieldofnight": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Venganza de la noche",
+        "description": "Libera la oscuridad de la Noche imbuida de poder mágico. Si se utiliza inmediatamente después de bloquear un ataque, absorbe su fuerza y potencia la habilidad."
+      }
+    ],
+    "effects": []
+  },
+  "buckler": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada con broquel",
+        "description": "Desvía un ataque cuerpo a cuerpo en el momento preciso y rompe la postura del enemigo. Es más rápida que una parada normal."
+      }
+    ],
+    "effects": []
+  },
+  "perfumersshield": {
+    "weight": 1.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Realiza una parada para desviar el ataque enemigo y romper su postura."
+      }
+    ],
+    "effects": [
+      "Aumenta la inmunidad en 40 puntos."
+    ]
+  },
+  "manserpentsshield": {
+    "weight": 2,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
+      }
+    ],
+    "effects": []
+  },
+  "ricketyshield": {
+    "weight": 1,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Parada",
+        "description": "Realiza una parada para desviar el ataque enemigo y romper su postura."
+      }
+    ],
+    "effects": []
   }
 }
