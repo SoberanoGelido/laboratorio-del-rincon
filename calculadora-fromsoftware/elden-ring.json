@@ -4315,51 +4315,6 @@
     ],
     "effects": []
   },
-  "rivetedwoodenshield": {
-    "weight": 3.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Elusión",
-        "description": "Realiza una maniobra evasiva con el escudo."
-      }
-    ],
-    "effects": []
-  },
-  "spiralhornshield": {
-    "weight": 3.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Elusión",
-        "description": "Realiza una maniobra evasiva con el escudo."
-      }
-    ],
-    "effects": []
-  },
-  "eclipsecrestheater": {
-    "weight": 3.5,
-    "upgrade": {
-      "system": "Piedras de forja"
-    },
-    "canChangeAffinity": true,
-    "protection": {},
-    "skills": [
-      {
-        "name": "Sin habilidad",
-        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
-      }
-    ],
-    "effects": []
-  },
   "greatturtleshell": {
     "weight": 5.5,
     "upgrade": {
@@ -4377,7 +4332,7 @@
       "Aumenta la recuperación de resistencia en 3 puntos por segundo."
     ]
   },
-  "beastcrestheater": {
+  "heatershield": {
     "weight": 3.5,
     "upgrade": {
       "system": "Piedras de forja"
@@ -4388,6 +4343,51 @@
       {
         "name": "Elusión",
         "description": "Realiza una maniobra evasiva con el escudo."
+      }
+    ],
+    "effects": []
+  },
+  "bluecrestheatershield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Elusión",
+        "description": "Realiza una maniobra evasiva con el escudo."
+      }
+    ],
+    "effects": []
+  },
+  "beastcrestheatershield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Elusión",
+        "description": "Realiza una maniobra evasiva con el escudo."
+      }
+    ],
+    "effects": []
+  },
+  "eclipsecrestheatershield": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Sin habilidad",
+        "description": "Este escudo no tiene una habilidad propia. Si el arma de la otra mano tiene una habilidad, se utilizará esa."
       }
     ],
     "effects": []
