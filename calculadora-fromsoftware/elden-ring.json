@@ -5020,7 +5020,7 @@
   "smolderingshield": {
     "weight": 3,
     "upgrade": {
-      "system": "Umbrapiedras de forja"
+      "system": "Piedras de forja"
     },
     "canChangeAffinity": false,
     "protection": {},
