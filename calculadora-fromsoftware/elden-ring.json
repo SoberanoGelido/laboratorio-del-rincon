@@ -5677,5 +5677,99 @@
       }
     ],
     "effects": []
+  },
+  "bloodyhelice": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Finura de la dinastía",
+        "description": "Adopta una postura evasiva para esquivar los ataques. Después, realiza un ataque fuerte para ejecutar un tajo amplio, o un ataque fuerte tras uno ligero para lanzar una estocada."
+      }
+    ],
+    "effects": []
+  },
+  "godskinstitcher": {
+    "weight": 7,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "greatepee": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "dragonkingscragblade": {
+    "weight": 8,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Transmutación tempestuosa",
+        "description": "Se transforma temporalmente en una nube roja de tormenta y surca el aire antes de recuperar su forma y lanzar una estocada cargada de electricidad. Mantén la habilidad para aumentar su alcance."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los dragones y un 15 % más a los dragones ancestrales."
+    ]
+  },
+  "queelignsgreatsword": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida empaladora",
+        "description": "Acumula fuerza y se lanza hacia delante con una potente estocada capaz de atravesar la guardia enemiga."
+      }
+    ],
+    "effects": []
+  },
+  "swordlance": {
+    "weight": 9,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Embestida gravitatoria giratoria",
+        "description": "Utiliza el poder de la gravedad para elevarse y lanzarse hacia delante en una embestida giratoria que golpea a los enemigos a su paso."
+      }
+    ],
+    "effects": [
+      "Inflige más daño mientras montas a caballo."
+    ]
   }
 }
