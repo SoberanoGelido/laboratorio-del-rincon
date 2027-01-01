@@ -40,7 +40,7 @@
         "affinityGender": "feminine"
       },
       "estoc": {
-        "affinityGender": "masculine"
+        "affinityGender": "femenine"
       },
       "cleanrotknightssword": {
         "affinityGender": "feminine"
@@ -148,7 +148,7 @@
         "affinityGender": "masculine"
       },
       "rapier": {
-        "affinityGender": "feminine"
+        "affinityGender": "masculine"
       },
       "rogiersrapier": {
         "affinityGender": "masculine"
