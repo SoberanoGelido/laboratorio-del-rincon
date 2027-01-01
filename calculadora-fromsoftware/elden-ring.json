@@ -5771,5 +5771,354 @@
     "effects": [
       "Inflige más daño mientras montas a caballo."
     ]
+  },
+  "longsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "shortsword": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Patada",
+        "description": "Da un paso hacia delante y ejecuta una potente patada que empuja a los enemigos y resulta eficaz contra quienes se protegen con un escudo."
+      }
+    ],
+    "effects": []
+  },
+  "broadsword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "lordswornsstraightsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "weatheredstraightsword": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "ornamentalstraightsword": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Templado dorado",
+        "description": "Cruza las dos espadas para imbuir sus ataques de poder sagrado. Mientras dure el efecto, los ataques fuertes ejecutan un combo con ambas espadas."
+      }
+    ],
+    "effects": []
+  },
+  "goldenepitaph": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Últimos ritos",
+        "description": "Alza el epitafio para otorgarte a ti y a los aliados cercanos el efecto de Orden sagrada, que aumenta el poder de ataque y resulta especialmente eficaz contra los que viven en la muerte."
+      }
+    ],
+    "effects": [
+      "Inflige un 30 % más de daño a los que viven en la muerte."
+    ]
+  },
+  "codedsword": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja imparable",
+        "description": "Lanza un amplio tajo de energía sagrada que atraviesa la guardia de los escudos y las armas."
+      }
+    ],
+    "effects": [
+      "Sus ataques no rebotan al golpear escudos."
+    ]
+  },
+  "swordofnightandflame": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Postura de noche y llamas",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un ataque ligero para lanzar un cometa mágico, o uno fuerte para liberar una llamarada que barre la zona frontal."
+      }
+    ],
+    "effects": []
+  },
+  "crystalsword": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "carianknightssword": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grandeza cariana",
+        "description": "Transforma la hoja en un gran espadón mágico y lo descarga con un poderoso tajo vertical. Puedes cargar la habilidad hasta dos veces para aumentar su alcance y potencia."
+      }
+    ],
+    "effects": []
+  },
+  "swordofsttrina": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Brumas del sueño",
+        "description": "Imbuye la espada con una esencia soporífera y libera una bruma morada que se extiende por una amplia zona frontal y provoca sueño a los enemigos."
+      }
+    ],
+    "effects": []
+  },
+  "miquellanknightssword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja sagrada",
+        "description": "Imbuye el arma con energía sagrada y lanza un proyectil de hojas doradas. El encantamiento permanece activo durante un breve periodo."
+      }
+    ],
+    "effects": []
+  },
+  "canesword": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "regaliaofeochaid": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Hoja danzante de Eochaid",
+        "description": "Imbuye la espada de energía y lánzala hacia delante en un ataque en espiral. La hoja continúa infligiendo daño mientras gira violentamente. Puedes cargar la habilidad para aumentar el alcance y la duración del giro."
+      }
+    ],
+    "effects": []
+  },
+  "noblesslendersword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "warhawkstalon": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "lazuliglintstonesword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Guijarro de piedra refulgente",
+        "description": "Imbuye la espada con magia y lanza un proyectil de piedra refulgente. Después, puedes ejecutar una estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "rottencrystalsword": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
+      }
+    ],
+    "effects": []
+  },
+  "velvetswordofsttrina": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Brumas del sueño eterno",
+        "description": "Imbuye la espada con una esencia soporífera y libera una bruma morada que se extiende por una amplia zona frontal e induce el sueño eterno."
+      }
+    ],
+    "effects": []
+  },
+  "stonesheathedsword": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Combate",
+        "description": "Adopta una postura con la espada en horizontal. Ejecuta un tajo ascendente que rompe la guardia enemiga con un ataque ligero, o una potente estocada hacia delante con un ataque fuerte."
+      }
+    ],
+    "effects": []
+  },
+  "swordoflight": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Luz",
+        "description": "Desata la luz grabada en la hoja y eleva la espada para liberar una luz cegadora cuyos numerosos rayos barren la zona. También aumenta temporalmente el daño de los ataques sagrados."
+      }
+    ],
+    "effects": []
+  },
+  "swordofdarkness": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Oscuridad",
+        "description": "Alza la espada y hiende la zona circundante con una nube de oscuridad que inflige daño sagrado y reduce temporalmente la negación de daño sagrado de los enemigos alcanzados."
+      }
+    ],
+    "effects": []
   }
 }
