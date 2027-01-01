@@ -7181,9 +7181,7 @@
         "description": "Se lanza hacia delante con el arma por delante, arrollando a los enemigos."
       }
     ],
-    "effects": [
-      "Inflige daño de fuego con sus ataques."
-    ]
+    "effects": []
   },
   "boltofgransax": {
     "weight": 8.5,
