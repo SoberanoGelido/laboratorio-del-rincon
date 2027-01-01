@@ -6122,5 +6122,280 @@
       }
     ],
     "effects": []
+  },
+  "battleaxe": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": []
+  },
+  "forkedhatchet": {
+    "weight": 2.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": [
+      "Salvo sus ataques ligeros, sus ataques infligen daño de perforación."
+    ]
+  },
+  "handaxe": {
+    "weight": 3.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso ligero",
+        "description": "Realiza una rápida esquiva hacia un lado. Puede utilizarse repetidamente y permite rodear al enemigo para colocarse a su espalda."
+      }
+    ],
+    "effects": []
+  },
+  "jawboneaxe": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": [
+      "Inflige daño de golpe en lugar de daño estándar."
+    ]
+  },
+  "ironcleaver": {
+    "weight": 6,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": []
+  },
+  "rippleblade": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": [
+      "Su escalado en Arcano también aumenta la acumulación de los efectos de estado aplicados mediante mejoras de arma."
+    ]
+  },
+  "celebrantscleaver": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": [
+      "Obtiene 10 runas cada vez que golpea a un enemigo."
+    ]
+  },
+  "icerindhatchet": {
+    "weight": 3,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Pisotón escarchado",
+        "description": "Da un pisotón en el suelo para extender una niebla gélida que provoca congelación."
+      }
+    ],
+    "effects": [
+      "Inflige un 20 % más de daño a los dragones y un 10 % más a los dragones ancestrales."
+    ]
+  },
+  "highlandaxe": {
+    "weight": 4.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y modifica los ataques fuertes."
+      }
+    ],
+    "effects": [
+      "Aumenta un 10 % el daño de ciertos ataques potenciados por rugidos mientras se lleva en una mano activa."
+    ]
+  },
+  "sacrificialaxe": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": [
+      "Restaura 4 puntos de concentración cuando muere un enemigo cercano mientras se lleva en una mano activa."
+    ]
+  },
+  "rosusaxe": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Invocación de Rosus",
+        "description": "Alza el hacha y convoca tres esqueletos que atacan al enemigo."
+      }
+    ],
+    "effects": []
+  },
+  "stormhawkaxe": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tormenta eléctrica",
+        "description": "Imbuye el hacha de relámpagos y la hace girar para crear pequeños tornados. Puede volver a activarse para realizar dos giros adicionales."
+      }
+    ],
+    "effects": []
+  },
+  "smithscriptaxe": {
+    "weight": 5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Golpes salvajes",
+        "description": "Blande el hacha repetidamente de lado a lado. Mantén pulsada la habilidad para continuar atacando y pulsa un ataque fuerte para ejecutar un golpe final."
+      }
+    ],
+    "effects": [
+      "Sus ataques fuertes y cargados arrojan el hacha, que regresa automáticamente a la mano."
+    ]
+  },
+  "deathknightstwinaxes": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Paso relámpago: hachas gemelas",
+        "description": "Se transforma en un relámpago y se lanza hacia delante. Puede continuar con una serie de tajos giratorios."
+      }
+    ],
+    "effects": []
+  },
+  "messmersoldiersaxe": {
+    "weight": 5.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y modifica los ataques fuertes."
+      }
+    ],
+    "effects": []
+  },
+  "forkedtonguehatchet": {
+    "weight": 4,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Llama dracónica",
+        "description": "Desata una llamarada de fuego frente a ti con un movimiento amplio del hacha."
+      }
+    ],
+    "effects": [
+      "Salvo sus ataques ligeros, sus ataques infligen daño de perforación."
+    ]
+  },
+  "warpedaxe": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Grito de guerra",
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y modifica los ataques fuertes."
+      }
+    ],
+    "effects": [
+      "Con las afinidades Frío, Veneno y Sangrienta, acumula estados alterados a un ritmo comparable al de las grandes hachas."
+    ]
   }
 }
