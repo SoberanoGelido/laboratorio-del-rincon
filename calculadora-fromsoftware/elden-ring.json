@@ -7488,5 +7488,82 @@
       }
     ],
     "effects": []
+  },
+  "scythe": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": []
+  },
+  "gravescythe": {
+    "weight": 9.5,
+    "upgrade": {
+      "system": "Piedras de forja"
+    },
+    "canChangeAffinity": true,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Tajo giratorio",
+        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+      }
+    ],
+    "effects": [
+      "Aumenta en 50 puntos la resistencia a la muerte mientras está equipada."
+    ]
+  },
+  "haloscythe": {
+    "weight": 8.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Anillo de luz de Miquella",
+        "description": "Blande la guadaña para lanzar un anillo de luz sagrada que permanece suspendido un instante antes de salir disparado hacia el enemigo."
+      }
+    ],
+    "effects": []
+  },
+  "wingedscythe": {
+    "weight": 7.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Alas de ángel",
+        "description": "Salta e imbuye la hoja en luz para ejecutar un tajo descendente. El impacto impide temporalmente que el objetivo utilice frascos de lágrimas."
+      }
+    ],
+    "effects": []
+  },
+  "obsidianlamina": {
+    "weight": 6.5,
+    "upgrade": {
+      "system": "Umbrapiedras de forja"
+    },
+    "canChangeAffinity": false,
+    "protection": {},
+    "skills": [
+      {
+        "name": "Danza de hoz dinástica",
+        "description": "Ejecuta una voltereta hacia atrás mientras cortas al enemigo y te alejas de él. Si vuelves a activar la habilidad, te abalanzas hacia delante con una serie de tajos."
+      }
+    ],
+    "effects": []
   }
 }
