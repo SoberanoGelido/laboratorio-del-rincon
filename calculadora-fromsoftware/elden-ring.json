@@ -2517,7 +2517,7 @@
     "skills": [
       {
         "name": "Rugido de trol",
-        "description": "Emite un potente rugido que genera ondas de choque y hace retroceder a los enemigos cercanos."
+        "description": "Emite un intenso rugido que genera ondas de choque y hace retroceder a los enemigos cercanos. Puede seguirse de un ataque potente que estrella el arma contra el suelo."
       }
     ],
     "effects": []
