@@ -275,7 +275,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": [
@@ -324,7 +324,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -356,7 +356,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": [
@@ -418,7 +418,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Emite un rugido bestial que aumenta el poder de ataque. Mientras está activo, los ataques fuertes se transforman en salvajes combos."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -463,7 +463,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Emite un rugido bestial que aumenta el poder de ataque. Mientras está activo, los ataques fuertes se transforman en salvajes combos."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -478,7 +478,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -912,7 +912,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -927,7 +927,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -957,7 +957,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -972,7 +972,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -1002,7 +1002,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -1109,7 +1109,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": [
@@ -1263,7 +1263,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -1277,7 +1277,7 @@
     "protection": {},
     "skills": [
       {
-        "name": "Carga hacia adelante",
+        "name": "Carga al frente",
         "description": "Avanza con el arma por delante para embestir a los enemigos."
       }
     ],
@@ -1462,7 +1462,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Lanza un rugido que aumenta la potencia de ataque y transforma los ataques fuertes en una combinación de golpes salvajes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -1822,7 +1822,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": [
@@ -1931,7 +1931,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": [
@@ -2057,7 +2057,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -2333,7 +2333,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Emite un rugido bestial que aumenta el poder de ataque. Mientras está activo, los ataques fuertes se transforman en salvajes combos."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -2532,7 +2532,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -2547,7 +2547,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -2592,7 +2592,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -2607,7 +2607,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Vuelve a activar la habilidad para ejecutar un ataque de seguimiento."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": [
@@ -2886,7 +2886,7 @@
     "protection": {},
     "skills": [
       {
-        "name": "Carga hacia adelante",
+        "name": "Carga al frente",
         "description": "Carga rápidamente hacia delante con el arma en la cadera y termina con una embestida. Puede mantenerse pulsado el botón para cubrir más distancia."
       }
     ],
@@ -6425,7 +6425,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Suelta un rugido bestial que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en un combo salvaje."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -6502,7 +6502,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Suelta un rugido bestial que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en un combo salvaje."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": [
@@ -6551,7 +6551,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Suelta un rugido bestial que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en un combo salvaje."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": [
@@ -7148,7 +7148,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Emite un rugido que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en una cadena de golpes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": [
@@ -7334,7 +7334,7 @@
     "skills": [
       {
         "name": "Rugido bárbaro",
-        "description": "Emite un rugido que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en una cadena de golpes."
+        "description": "Suelta un rugido bestial para infundirte ánimos y aumentar tu potencia de ataque. Mientras está activa, transforma los ataques potentes en un salvaje ataque combinado."
       }
     ],
     "effects": []
@@ -7504,7 +7504,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": []
@@ -7519,7 +7519,7 @@
     "skills": [
       {
         "name": "Tajo giratorio",
-        "description": "Gira el cuerpo para cortar a los enemigos cercanos. Puede activarse de nuevo para continuar encadenando tajos."
+        "description": "Ataca a los enemigos mientras giras el cuerpo. Puedes seguir usando el arma para encadenar varios ataques sucesivos."
       }
     ],
     "effects": [
