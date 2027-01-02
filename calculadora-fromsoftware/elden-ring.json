@@ -6265,7 +6265,7 @@
     "skills": [
       {
         "name": "Grito de guerra",
-        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y modifica los ataques fuertes."
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
       }
     ],
     "effects": [
@@ -6361,7 +6361,7 @@
     "skills": [
       {
         "name": "Grito de guerra",
-        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y modifica los ataques fuertes."
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
       }
     ],
     "effects": []
@@ -6393,7 +6393,7 @@
     "skills": [
       {
         "name": "Grito de guerra",
-        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y modifica los ataques fuertes."
+        "description": "Emite un grito de guerra que aumenta temporalmente el poder de ataque y transforma los ataques fuertes en embestidas."
       }
     ],
     "effects": [
