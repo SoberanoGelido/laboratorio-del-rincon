@@ -618,7 +618,9 @@
         "description": "Imbuye el arma con las llamas del Príncipe de la Muerte para infligir el efecto de muerte a los enemigos. Una segunda activación ejecuta un tajo descendente que provoca una explosión."
       }
     ],
-    "effects": []
+    "effects": [
+      "La habilidad Llamarada mortal acumula 30 puntos de Necroplaga con los ataques y 70 puntos con la explosión de la segunda activación."
+    ]
   },
   "eleonoraspoleblade": {
     "weight": 6,
